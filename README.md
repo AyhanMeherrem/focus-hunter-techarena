@@ -2,11 +2,13 @@
 
 Ekibin ortak çalışma deposu. Buradaki her şey, projeye katılan birinin sıfırdan bağlam toplamadan kaldığı yerden devam edebilmesi için yazıldı. Ayrıntılı deney günlüğü `docs/analiz_gunlugu.md`, sürüm notları `docs/surumler/`, bütün platform skorları `docs/platform_skorlari.md`.
 
-**Şu anki en iyi:** `cozumler/solution_v67_dusukdolgu.py`, public **2373.4** (Ayhan hattı, v58a üzerine kurulu). Takım hattının en iyisi `cozumler/solution_v58a_tepesonrasi60.py`, public 2321.3.
+**Şu anki en iyi:** `cozumler/solution_v77_sx2birlesik_06.py`, public **2377.2** (Ayhan hattı, v67 üzerine kurulu).
+
+> ⏳ **Submission bekliyor:** `cozumler/solution_v80_tepekimlik.py` (PK: tepe-kimliği uzmanı) henüz gönderilmedi; hak açılınca atılacak. Yerel beklenti ≈ 2380–2382. Ayrıntı: `docs/surumler/README_v74_v77_v80.md`. Takım hattının en iyisi `cozumler/solution_v58a_tepesonrasi60.py`, public 2321.3.
 
 İki çözüm hattı var:
 - **Takım hattı (Murat):** v51a → v58a. Aşağıdaki bölümlerin çoğu bu hattı anlatıyor.
-- **Ayhan hattı (ajan):** v58a üzerine v61 → v62 → v67. Ayrıntılar: `docs/surumler/README_v61_v62_v67.md`. LSX ve Z1C'nin eğitim scriptleri `kod/ajan/` altında.
+- **Ayhan hattı (ajan):** v58a üzerine v61 → v62 → v67 → v74a → v77 → v80. Ayrıntılar: `docs/surumler/README_v61_v62_v67.md` ve `docs/surumler/README_v74_v77_v80.md`. LSX ve Z1C'nin eğitim scriptleri `kod/ajan/` altında.
 
 **Dikkat, numara çakışması:** Ayhan hattının v54–v58 dosyaları (ör. `solution_v54_final_birlesik.py`, `solution_v58_F2b_agresif.py`) takım hattının aynı numaralı dosyalarından farklı. Sürümü her zaman tam dosya adıyla anın.
 
@@ -95,7 +97,10 @@ Negatif sayı = bileşen çıkarılınca puan düşüyor, yani bileşen faydalı
 | v58_F2b_agresif (Ayhan) | S2 + erken durma TA 0.6, baskınlık ≥ 1.2 + rafine ayarı | 2322 |
 | v61_lsx09 (Ayhan) | v58a + LSX + rafine ayarı | 2365.0 |
 | v62_lsxc_dl06 (Ayhan) | LSX eşikleri 0.7/0.5 + Z2 0.6 | 2370.7 |
-| **v67_dusukdolgu (Ayhan)** | + Z1C + es 0.6 + düşük kontrast dolgusu | **2373.4** |
+| v67_dusukdolgu (Ayhan) | + Z1C + es 0.6 + düşük kontrast dolgusu | 2373.4 |
+| v74a_sx2_08 (Ayhan) | + SX2: güçlü tepe durma uzmanı (0.8) | ≈ 2376 |
+| **v77_sx2birlesik_06 (Ayhan)** | SX2 0.8 VEYA SX2b 0.6 | **2377.2** |
+| v80_tepekimlik (Ayhan) | + PK: tepe-kimliği uzmanı (gerçek etiket, tepeden 4+ sonra, 0.9) | ⏳ gönderilmedi |
 
 ## 5. Kapanan kaldıraçlar (tekrar denemeyin)
 
@@ -112,6 +117,13 @@ Negatif sayı = bileşen çıkarılınca puan düşüyor, yani bileşen faydalı
 - Yaklaşma adımını büyütmek, dolgu bütçesini kısmak, ufku kısaltmak, P > 0.0008, LSX'i DAgger ile yeniden eğitmek: hepsi yerelde negatif.
 
 ## 6. Açık kaldıraçlar ve devam eden işler
+
+**Yeni ana bulgu (kahin deneyi, `kod/ajan/oracle_stop.py`):**
+- Taramayı hedefin 10 ötesinde durdurmak r'de vaka başına **+30** verim ediyor (O 19 → 10, yalnız 1 kayıp).
+- Uzak bölgede adımı büyütmek ise tavanda bile +3.
+- Yani en büyük açık kaldıraç **durma noktası**. v80'in PK uzmanı bunun ilk adımı (r E +6.3 → +12.7).
+- Sıradaki iş: PK + veto modeli (`kod/ajan/pkv.py`, `pkvtrain.py`). Ayrıntı: `docs/surumler/README_v74_v77_v80.md`.
+
 
 | # | Kaldıraç | Durum | Beklenti (public) |
 |---|---|---|---|
@@ -161,13 +173,13 @@ Kütüphaneler:
 
 | Yol | İçerik |
 |---|---|
-| `cozumler/` | Takım hattı (v51a, v53a, v54s2, v56b, v57b, v58a), baseline'lar (v43a, v44, v45) ve Ayhan hattı (v46–v48, v53a_takim–v68, v73–v77). Skorlar: `docs/platform_skorlari.md` |
+| `cozumler/` | Takım hattı (v51a, v53a, v54s2, v56b, v57b, v58a), baseline'lar (v43a, v44, v45) ve Ayhan hattı (v46–v48, v53a_takim–v68, v73–v77, v80). Skorlar: `docs/platform_skorlari.md` |
 | `kod/` | Değerlendirme, kütüphaneler, toplayıcılar, eğiticiler, kaynak üreticiler (`genNN.py`), arka plan hatları |
 | `modeller/` | Son uzman modelleri (`gbm_es2_L5w2.py`, `gbm_sx_L5.py`) |
 | `docs/analiz_gunlugu.md` | Bütün deneylerin tarihli günlüğü |
 | `docs/surumler/` | Sürüm README'leri (v45–v57; Ayhan hattı: v58_F2b, v61, v62/v64, v61–v67 ablasyonlu) |
 | `docs/ajan/` | Ayhan hattının (ajan) özeti, deney günlüğü, aday README'leri, sonuçları ve eski (v2–v44) belgeler |
-| `kod/ajan/` | Ayhan hattının araçları: LSX, Z1C, Z1b, SX2 eğitimi, değerlendirme, kalibratör (arşiv; yollar düzeltilmeli, bkz. içindeki README) |
+| `kod/ajan/` | Ayhan hattının araçları: LSX, Z1C, Z1b, SX2, PK (tepe-kimliği + veto) eğitimi, kahin deneyleri, değerlendirme, kalibratör (arşiv; yollar düzeltilmeli, bkz. içindeki README) |
 | `docs/platform_skorlari.md` | Gönderilen her dosyanın public skoru |
 
 Eğitim verileri (`*.npz`) büyük olduğu için depoda yok; toplayıcılarla yeniden üretilir.
