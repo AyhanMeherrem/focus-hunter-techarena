@@ -6,9 +6,9 @@ Taban: `solution_v67_dusukdolgu.py` (public 2373.4). Her sürüm bir öncekinin 
 |---|---|---|---|
 | v74a | `solution_v74a_sx2_08.py` | SX2: güçlü tepeler için ikinci tepe-sonrası durma uzmanı (eşik 0.8) | ≈ 2376 |
 | v77 | `solution_v77_sx2birlesik_06.py` | SX2 + SX2b birleşimi (biri "dur" derse dur) | **2377.2** |
-| v80 | `solution_v80_tepekimlik.py` | PK: tepe-kimliği uzmanı (gerçek etiketle eğitildi) | ⏳ **gönderilmedi, submission atılacak** |
+| v80 | `solution_v80_tepekimlik.py` | PK: tepe-kimliği uzmanı (gerçek etiketle eğitildi) | **2378.4** |
 
-> **Not:** v80 henüz platforma gönderilmedi; submission hakkı açılınca atılacak. Skor gelince bu tabloya ve `docs/platform_skorlari.md`'ye eklenmeli.
+> **Platform sonucu:** v80 **2378.4** (+1.2). Yerel r verimi v77'ye göre +6.4 arttığı halde platforma yalnız +1.2 taşındı (≈ %20). v77'de taşınma ≈ %20–40'tı (yerel +6.3 → platform v67'ye göre +3.8). Ayrıntı: bölüm 6.
 
 ---
 
@@ -136,7 +136,7 @@ def pkgate(self, index, value):
 
 - case15 2819; 135 uç vakada yeni sıfır yok.
 - **Kayıplar:** r'deki fazladan kayıpların hepsi yakında ikinci bir tepesi olan ailelerde (R_2nd_lower_near, R_2nd_close_near). Toplamdaki fazlanın çoğu g kütüphanesinden (lib6, hepsi çok tepeli).
-- **Beklenti:** v77'deki taşınma oranıyla (≈ %50) kabaca **+3…+5** (≈ 2380–2382).
+- **Beklenti:** v77'deki taşınma oranıyla (≈ %50) kabaca **+3…+5** (≈ 2380–2382) bekleniyordu. **Gerçekleşen: 2378.4 (+1.2).**
 - **Risk:** Public'te yakın ikinci tepeli vakalar varsa her yeni sıfır ≈ −25.
 
 **Araçlar:**
@@ -168,3 +168,17 @@ Tutulmuş 8 tohumda, r için:
 | Veto T0.5 (LOSS 3) | +25 k | 5 |
 
 **Durum:** Veto henüz çözüm dosyasına eklenip uçtan uca test edilmedi. Sıradaki aday: PK 0.8–0.85 + veto. Hedef: r verimi +20 seviyesi, kayıplar v80 düzeyinde.
+
+## 6. v80 platform sonucu ve çıkarımlar
+
+| | Yerel r verimi E (v67'ye göre) | Platform | Platform farkı (v67'ye göre) |
+|---|---|---|---|
+| v74a | +3.7 | ≈ 2376 | ≈ +2.6 |
+| v77 | +6.3 | 2377.2 | +3.8 |
+| v80 | +12.2 (iki setin ort.) | 2378.4 | +5.0 |
+
+- **Taşınma oranı:** yerel r veriminin platforma taşınma oranı düşük ve azalıyor. Sırasıyla ≈ %70, %60, %40; son adımın kendi marjı ise ≈ %20 (+6.4 → +1.2).
+- **Olası nedenler:**
+  1. PK'nin kazancı yerelde en çok aşımı büyük olan ailelerde (geniş, gürültülü, çok düşük kontrastlı, erken tepeler). Public set bu tiplerden daha az içeriyor olabilir.
+  2. Ya da public'te 1 yeni sıfır oluştu (≈ −25) ve verim kazancı onu telafi etti. Puanın düşmemesi, en azından net bir felaket olmadığını gösteriyor.
+- **Sonuç:** Durma noktasında tavan yerelde büyük (+30), ama platformda bu kaldıraç beklenenden küçük görünüyor. Bir sonraki adım (PK + veto, daha düşük eşik) yalnızca kayıp sayısı v80 düzeyinde kalırsa denenmeli. Beklenti: platforma yerel kazancın ≈ %20–40'ı.

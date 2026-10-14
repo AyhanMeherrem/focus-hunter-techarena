@@ -100,8 +100,8 @@ Not: Bu hattın v54–v58 numaraları Murat'ın hattıyla çakışıyor ama dosy
 | solution_v68_ince.py | 2345.5 | LSX 0.65/0.45 — 1 vaka kaybı, kullanmayın |
 | solution_t1_sx0.4.py | 2352.1 | v67 + sx 0.4 — vaka kaybı, kullanmayın |
 | solution_v74a_sx2_08.py | ≈ 2376 | v67 + SX2 (güçlü tepe durma uzmanı) |
-| **solution_v77_sx2birlesik_06.py** | **2377.2** | **en iyi:** SX2 0.8 VEYA SX2b 0.6 |
-| solution_v80_tepekimlik.py | ⏳ | **gönderilmedi, submission atılacak**: + PK tepe-kimliği uzmanı |
+| solution_v77_sx2birlesik_06.py | 2377.2 | SX2 0.8 VEYA SX2b 0.6 |
+| **solution_v80_tepekimlik.py** | **2378.4** | **en iyi:** + PK tepe-kimliği uzmanı (+1.2; yerel r E +6.4 fazla olmasına rağmen) |
 
 
 Gönderilmemiş ya da skoru kayıtlı olmayan Ayhan hattı dosyaları (v53a_takim, v55_*, v56_z1w_085, v57_*, v58_F1/F2, v59_*, v60a, v61_lsx08, v62_lsxc, v65_*, v66, v73, v74b, v77_sx2birlesik_065): skor biliniyorsa buraya ekleyin.

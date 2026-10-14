@@ -2,9 +2,7 @@
 
 Ekibin ortak çalışma deposu. Buradaki her şey, projeye katılan birinin sıfırdan bağlam toplamadan kaldığı yerden devam edebilmesi için yazıldı. Ayrıntılı deney günlüğü `docs/analiz_gunlugu.md`, sürüm notları `docs/surumler/`, bütün platform skorları `docs/platform_skorlari.md`.
 
-**Şu anki en iyi:** `cozumler/solution_v77_sx2birlesik_06.py`, public **2377.2** (Ayhan hattı, v67 üzerine kurulu).
-
-> ⏳ **Submission bekliyor:** `cozumler/solution_v80_tepekimlik.py` (PK: tepe-kimliği uzmanı) henüz gönderilmedi; hak açılınca atılacak. Yerel beklenti ≈ 2380–2382. Ayrıntı: `docs/surumler/README_v74_v77_v80.md`. Takım hattının en iyisi `cozumler/solution_v58a_tepesonrasi60.py`, public 2321.3.
+**Şu anki en iyi:** `cozumler/solution_v80_tepekimlik.py`, public **2378.4** (Ayhan hattı, v77 + PK tepe-kimliği uzmanı). Ayrıntı: `docs/surumler/README_v74_v77_v80.md`. Takım hattının en iyisi `cozumler/solution_v58a_tepesonrasi60.py`, public 2321.3.
 
 İki çözüm hattı var:
 - **Takım hattı (Murat):** v51a → v58a. Aşağıdaki bölümlerin çoğu bu hattı anlatıyor.
@@ -99,8 +97,8 @@ Negatif sayı = bileşen çıkarılınca puan düşüyor, yani bileşen faydalı
 | v62_lsxc_dl06 (Ayhan) | LSX eşikleri 0.7/0.5 + Z2 0.6 | 2370.7 |
 | v67_dusukdolgu (Ayhan) | + Z1C + es 0.6 + düşük kontrast dolgusu | 2373.4 |
 | v74a_sx2_08 (Ayhan) | + SX2: güçlü tepe durma uzmanı (0.8) | ≈ 2376 |
-| **v77_sx2birlesik_06 (Ayhan)** | SX2 0.8 VEYA SX2b 0.6 | **2377.2** |
-| v80_tepekimlik (Ayhan) | + PK: tepe-kimliği uzmanı (gerçek etiket, tepeden 4+ sonra, 0.9) | ⏳ gönderilmedi |
+| v77_sx2birlesik_06 (Ayhan) | SX2 0.8 VEYA SX2b 0.6 | 2377.2 |
+| **v80_tepekimlik (Ayhan)** | + PK: tepe-kimliği uzmanı (gerçek etiket, tepeden 4+ sonra, 0.9) | **2378.4** |
 
 ## 5. Kapanan kaldıraçlar (tekrar denemeyin)
 
@@ -121,7 +119,7 @@ Negatif sayı = bileşen çıkarılınca puan düşüyor, yani bileşen faydalı
 **Yeni ana bulgu (kahin deneyi, `kod/ajan/oracle_stop.py`):**
 - Taramayı hedefin 10 ötesinde durdurmak r'de vaka başına **+30** verim ediyor (O 19 → 10, yalnız 1 kayıp).
 - Uzak bölgede adımı büyütmek ise tavanda bile +3.
-- Yani en büyük açık kaldıraç **durma noktası**. v80'in PK uzmanı bunun ilk adımı (r E +6.3 → +12.7).
+- Yani en büyük açık kaldıraç **durma noktası**. v80'in PK uzmanı bunun ilk adımı: yerelde r E +6.3 → +12.7, ama platformda yalnız +1.2. Yerel r verimi platforma beklenenden çok daha az taşınıyor (aşağıdaki nota bakın).
 - Sıradaki iş: PK + veto modeli (`kod/ajan/pkv.py`, `pkvtrain.py`). Ayrıntı: `docs/surumler/README_v74_v77_v80.md`.
 
 
