@@ -1,0 +1,5 @@
+LOSS 5.0: kayıp-AUC 0.758 | T0.6:   +23923 k5 r0 n1471 | T0.7:   +12877 k2 r0 n936 | T0.8:    +5172 k1 r0 n486 | T0.9:     +804 k0 r0 n173 | T0.95:      +52 k0 r0 n56
+LOSS 10.0: kayıp-AUC 0.754 | T0.6:   +13991 k2 r0 n1058 | T0.7:    +8230 k1 r0 n733 | T0.8:    +3798 k1 r0 n448 | T0.9:    +1413 k0 r0 n202 | T0.95:     +327 k0 r0 n97
+LOSS 20.0: kayıp-AUC 0.750 | T0.6:    +9183 k3 r1 n863 | T0.7:    +7709 k2 r0 n649 | T0.8:    +4533 k1 r0 n469 | T0.9:    +1936 k1 r0 n263 | T0.95:     +866 k1 r0 n151
+export kontrol max fark 0.0
+yazildi gbm_sx2b.py

@@ -1,0 +1,79 @@
+[süre 383s]
+== m2_rg0.8_d0.05.py  vs solution_v47_yeniguard_dl08.py  seeds=101..109 cnt=30
+  o    n 8910 fark  -0.18±0.41  Es -0.48±0.16  kayıp   0(0s/0m) kurt   1  Q 100.4->100.4 R 1.821->1.825  O  61.9-> 61.9  kal   -1.2  tmax 0.14
+  r    n 7830 fark  -2.41±0.89  Es -2.62±0.27  kayıp   1(1s/0m) kurt   1  Q  65.9-> 66.1 R 1.387->1.440  O  35.8-> 35.8  kal   -8.5  tmax 0.11
+  x    n 3240 fark  +0.03±2.21  Es -0.56±0.33  kayıp   1(0s/1m) kurt   2  Q  87.3-> 87.4 R 1.894->1.899  O  64.2-> 64.2  kal   -5.9  tmax 0.14
+  t    n 4590 fark  -2.40±0.86  Es -3.07±0.41  kayıp   0(0s/0m) kurt   1  Q  62.5-> 62.8 R 1.456->1.520  O  27.2-> 27.2  kal   -7.7  tmax 0.11
+  p    n 2700 fark  -2.02±0.38  Es -2.18±0.41  kayıp   0(0s/0m) kurt   0  Q  58.6-> 58.8 R 1.552->1.593  O  34.7-> 34.7  kal   -5.5  tmax 0.16
+  s    n 1350 fark  -5.16±3.96  Es -2.57±0.67  kayıp   1(1s/0m) kurt   0  Q  62.8-> 63.1 R 1.470->1.533  O  22.9-> 22.9  kal  -18.9  tmax 0.09
+  g    n 2160 fark  -3.49±0.55  Es +0.00± nan  kayıp   0(0s/0m) kurt   0  Q  65.2-> 65.5 R 1.555->1.643  O  29.2-> 29.2  kal   +0.0  tmax 0.13
+  h    n 1350 fark  -0.50±0.36  Es -0.91±0.66  kayıp   0(0s/0m) kurt   0  Q  93.0-> 93.1 R 1.813->1.834  O  71.8-> 71.8  kal   -2.3  tmax 0.14
+  all  n32130 fark  -1.62±0.39  Es -1.75±0.13  kayıp   3(2s/1m) kurt   5  Q  76.6-> 76.8 R 1.605->1.643  O  44.2-> 44.2  kal   -6.0  tmax 0.16
+  real n12150 fark  -2.61±0.56  Es -2.50±0.25  kayıp   1(1s/0m) kurt   1  Q  64.2-> 64.5 R 1.524->1.583  O  32.0-> 32.0  kal   -7.8  tmax 0.16
+  kayıplar: ['r:R_mid_thi:101:13', 'x:X_2nd_higher:104:11', 's:S_ripple:101:17']
+  kurtarmalar: ['o:plateau_noisy:104:5', 'r:R_vlo:106:8', 'x:X_asym:102:11', 'x:X_shoulderL:108:23', 't:T_mid_late:101:24']
+== m2_rg0.8_d0.02.py  vs solution_v47_yeniguard_dl08.py  seeds=101..109 cnt=30
+  o    n 8910 fark  -0.10±0.40  Es -0.37±0.15  kayıp   0(0s/0m) kurt   1  Q 100.4->100.4 R 1.821->1.824  O  61.9-> 61.9  kal   -0.9  tmax 0.15
+  r    n 7830 fark  -1.30±0.88  Es -1.41±0.23  kayıp   1(1s/0m) kurt   1  Q  65.9-> 66.0 R 1.387->1.414  O  35.8-> 35.8  kal   -5.5  tmax 0.15
+  x    n 3240 fark  +0.03±2.21  Es -0.56±0.33  kayıp   1(0s/1m) kurt   2  Q  87.3-> 87.4 R 1.894->1.899  O  64.2-> 64.2  kal   -5.9  tmax 0.11
+  t    n 4590 fark  -1.70±0.85  Es -2.39±0.39  kayıp   0(0s/0m) kurt   1  Q  62.5-> 62.7 R 1.456->1.504  O  27.2-> 27.2  kal   -6.0  tmax 0.12
+  p    n 2700 fark  -1.22±0.37  Es -1.32±0.40  kayıp   0(0s/0m) kurt   0  Q  58.6-> 58.8 R 1.552->1.576  O  34.7-> 34.7  kal   -3.3  tmax 0.18
+  s    n 1350 fark  -4.32±3.95  Es -1.80±0.63  kayıp   1(1s/0m) kurt   0  Q  62.8-> 63.0 R 1.470->1.516  O  22.9-> 22.9  kal  -16.9  tmax 0.07
+  g    n 2160 fark  -2.53±0.53  Es +0.00± nan  kayıp   0(0s/0m) kurt   0  Q  65.2-> 65.5 R 1.555->1.618  O  29.2-> 29.2  kal   +0.0  tmax 0.09
+  h    n 1350 fark  -0.31±0.36  Es -0.56±0.66  kayıp   0(0s/0m) kurt   0  Q  93.0-> 93.1 R 1.813->1.827  O  71.8-> 71.8  kal   -1.4  tmax 0.13
+  all  n32130 fark  -1.05±0.39  Es -1.15±0.12  kayıp   3(2s/1m) kurt   5  Q  76.6-> 76.8 R 1.605->1.629  O  44.2-> 44.2  kal   -4.5  tmax 0.18
+  real n12150 fark  -1.88±0.56  Es -1.78±0.24  kayıp   1(1s/0m) kurt   1  Q  64.2-> 64.5 R 1.524->1.566  O  32.0-> 32.0  kal   -6.0  tmax 0.18
+  kayıplar: ['r:R_mid_thi:101:13', 'x:X_2nd_higher:104:11', 's:S_ripple:101:17']
+  kurtarmalar: ['o:plateau_noisy:104:5', 'r:R_vlo:106:8', 'x:X_asym:102:11', 'x:X_shoulderL:108:23', 't:T_mid_late:101:24']
+== m2_rg0.7_d0.05.py  vs solution_v47_yeniguard_dl08.py  seeds=101..109 cnt=30
+  o    n 8910 fark  -0.07±0.41  Es -0.33±0.19  kayıp   0(0s/0m) kurt   1  Q 100.4->100.4 R 1.821->1.822  O  61.9-> 61.9  kal   -0.8  tmax 0.17
+  r    n 7830 fark  -2.42±0.90  Es -2.63±0.33  kayıp   1(1s/0m) kurt   1  Q  65.9-> 66.1 R 1.387->1.437  O  35.8-> 35.8  kal   -8.6  tmax 0.11
+  x    n 3240 fark  +0.07±2.21  Es -0.50±0.34  kayıp   1(0s/1m) kurt   2  Q  87.3-> 87.4 R 1.894->1.898  O  64.2-> 64.2  kal   -5.7  tmax 0.09
+  t    n 4590 fark  -2.37±0.86  Es -3.04±0.42  kayıp   0(0s/0m) kurt   1  Q  62.5-> 62.8 R 1.456->1.520  O  27.2-> 27.2  kal   -7.6  tmax 0.13
+  p    n 2700 fark  -2.01±0.38  Es -2.16±0.41  kayıp   0(0s/0m) kurt   0  Q  58.6-> 58.8 R 1.552->1.593  O  34.7-> 34.7  kal   -5.4  tmax 0.14
+  s    n 1350 fark  -5.16±3.96  Es -2.57±0.67  kayıp   1(1s/0m) kurt   0  Q  62.8-> 63.1 R 1.470->1.533  O  22.9-> 22.9  kal  -18.9  tmax 0.08
+  g    n 2160 fark  -3.54±0.57  Es +0.00± nan  kayıp   0(0s/0m) kurt   0  Q  65.2-> 65.5 R 1.555->1.642  O  29.2-> 29.2  kal   +0.0  tmax 0.12
+  h    n 1350 fark  -2.37±3.83  Es -0.77±0.68  kayıp   1(1s/0m) kurt   0  Q  93.0-> 93.2 R 1.813->1.831  O  71.8-> 71.8  kal  -11.9  tmax 0.14
+  all  n32130 fark  -1.66±0.43  Es -1.70±0.14  kayıp   4(3s/1m) kurt   5  Q  76.6-> 76.8 R 1.605->1.640  O  44.2-> 44.2  kal   -6.4  tmax 0.17
+  real n12150 fark  -2.81±0.71  Es -2.47±0.25  kayıp   2(2s/0m) kurt   1  Q  64.2-> 64.5 R 1.524->1.583  O  32.0-> 32.0  kal   -9.3  tmax 0.14
+  kayıplar: ['r:R_mid_thi:101:13', 'x:X_2nd_higher:104:11', 's:S_ripple:101:17', 'h:H_broad40:106:23']
+  kurtarmalar: ['o:plateau_noisy:104:5', 'r:R_vlo:106:8', 'x:X_asym:102:11', 'x:X_shoulderL:108:23', 't:T_mid_late:101:24']
+== m2_rg0.7_d0.02.py  vs solution_v47_yeniguard_dl08.py  seeds=101..109 cnt=30
+  o    n 8910 fark  +0.02±0.41  Es -0.22±0.19  kayıp   0(0s/0m) kurt   1  Q 100.4->100.4 R 1.821->1.820  O  61.9-> 61.9  kal   -0.6  tmax 0.16
+  r    n 7830 fark  -1.18±0.89  Es -1.29±0.31  kayıp   1(1s/0m) kurt   1  Q  65.9-> 66.0 R 1.387->1.408  O  35.8-> 35.8  kal   -5.2  tmax 0.18
+  x    n 3240 fark  +0.07±2.21  Es -0.50±0.34  kayıp   1(0s/1m) kurt   2  Q  87.3-> 87.4 R 1.894->1.898  O  64.2-> 64.2  kal   -5.7  tmax 0.10
+  t    n 4590 fark  -1.65±0.85  Es -2.33±0.40  kayıp   0(0s/0m) kurt   1  Q  62.5-> 62.7 R 1.456->1.503  O  27.2-> 27.2  kal   -5.8  tmax 0.11
+  p    n 2700 fark  -1.20±0.37  Es -1.30±0.40  kayıp   0(0s/0m) kurt   0  Q  58.6-> 58.8 R 1.552->1.576  O  34.7-> 34.7  kal   -3.2  tmax 0.16
+  s    n 1350 fark  -4.32±3.95  Es -1.80±0.63  kayıp   1(1s/0m) kurt   0  Q  62.8-> 63.0 R 1.470->1.516  O  22.9-> 22.9  kal  -16.9  tmax 0.10
+  g    n 2160 fark  -2.44±0.56  Es +0.00± nan  kayıp   0(0s/0m) kurt   0  Q  65.2-> 65.5 R 1.555->1.613  O  29.2-> 29.2  kal   +0.0  tmax 0.10
+  h    n 1350 fark  -2.18±3.83  Es -0.42±0.68  kayıp   1(1s/0m) kurt   0  Q  93.0-> 93.2 R 1.813->1.825  O  71.8-> 71.8  kal  -11.0  tmax 0.13
+  all  n32130 fark  -1.05±0.43  Es -1.05±0.13  kayıp   4(3s/1m) kurt   5  Q  76.6-> 76.7 R 1.605->1.626  O  44.2-> 44.2  kal   -4.7  tmax 0.18
+  real n12150 fark  -2.05±0.70  Es -1.74±0.24  kayıp   2(2s/0m) kurt   1  Q  64.2-> 64.5 R 1.524->1.564  O  32.0-> 32.0  kal   -7.5  tmax 0.16
+  kayıplar: ['r:R_mid_thi:101:13', 'x:X_2nd_higher:104:11', 's:S_ripple:101:17', 'h:H_broad40:106:23']
+  kurtarmalar: ['o:plateau_noisy:104:5', 'r:R_vlo:106:8', 'x:X_asym:102:11', 'x:X_shoulderL:108:23', 't:T_mid_late:101:24']
+== m2_rg0.6_d0.05.py  vs solution_v47_yeniguard_dl08.py  seeds=101..109 cnt=30
+  o    n 8910 fark  -0.56±0.91  Es -0.21±0.20  kayıp   2(2s/0m) kurt   1  Q 100.4->100.4 R 1.821->1.820  O  61.9-> 61.9  kal   -3.9  tmax 0.18
+  r    n 7830 fark  -2.31±0.90  Es -2.51±0.33  kayıp   1(1s/0m) kurt   1  Q  65.9-> 66.1 R 1.387->1.434  O  35.8-> 35.8  kal   -8.3  tmax 0.12
+  x    n 3240 fark  +0.09±2.21  Es -0.47±0.35  kayıp   1(0s/1m) kurt   2  Q  87.3-> 87.4 R 1.894->1.898  O  64.2-> 64.2  kal   -5.6  tmax 0.12
+  t    n 4590 fark  -2.35±0.86  Es -3.01±0.42  kayıp   0(0s/0m) kurt   1  Q  62.5-> 62.8 R 1.456->1.519  O  27.2-> 27.2  kal   -7.5  tmax 0.11
+  p    n 2700 fark  -1.97±0.39  Es -2.12±0.41  kayıp   0(0s/0m) kurt   0  Q  58.6-> 58.8 R 1.552->1.593  O  34.7-> 34.7  kal   -5.3  tmax 0.14
+  s    n 1350 fark  -5.09±3.96  Es -2.52±0.67  kayıp   1(1s/0m) kurt   0  Q  62.8-> 63.1 R 1.470->1.532  O  22.9-> 22.9  kal  -18.7  tmax 0.09
+  g    n 2160 fark  -3.54±0.57  Es +0.00± nan  kayıp   0(0s/0m) kurt   0  Q  65.2-> 65.5 R 1.555->1.642  O  29.2-> 29.2  kal   +0.0  tmax 0.09
+  h    n 1350 fark  -2.87±3.90  Es -1.68±1.52  kayıp   1(1s/0m) kurt   0  Q  93.0-> 93.2 R 1.813->1.827  O  71.8-> 71.8  kal  -14.1  tmax 0.14
+  all  n32130 fark  -1.78±0.48  Es -1.64±0.15  kayıp   6(5s/1m) kurt   5  Q  76.6-> 76.8 R 1.605->1.639  O  44.2-> 44.2  kal   -7.3  tmax 0.18
+  real n12150 fark  -2.84±0.71  Es -2.52±0.29  kayıp   2(2s/0m) kurt   1  Q  64.2-> 64.5 R 1.524->1.582  O  32.0-> 32.0  kal   -9.4  tmax 0.14
+  kayıplar: ['o:poisson_k3:106:18', 'o:drift_floor:107:22', 'r:R_mid_thi:101:13', 'x:X_2nd_higher:104:11', 's:S_ripple:101:17', 'h:H_broad40:106:23']
+  kurtarmalar: ['o:plateau_noisy:104:5', 'r:R_vlo:106:8', 'x:X_asym:102:11', 'x:X_shoulderL:108:23', 't:T_mid_late:101:24']
+== m2_rg0.6_d0.02.py  vs solution_v47_yeniguard_dl08.py  seeds=101..109 cnt=30
+  o    n 8910 fark  -0.47±0.91  Es -0.09±0.20  kayıp   2(2s/0m) kurt   1  Q 100.4->100.4 R 1.821->1.818  O  61.9-> 61.9  kal   -3.7  tmax 0.16
+  r    n 7830 fark  -1.00±0.90  Es -1.08±0.32  kayıp   1(1s/0m) kurt   1  Q  65.9-> 66.0 R 1.387->1.404  O  35.8-> 35.8  kal   -4.7  tmax 0.13
+  x    n 3240 fark  +0.09±2.21  Es -0.47±0.35  kayıp   1(0s/1m) kurt   2  Q  87.3-> 87.4 R 1.894->1.898  O  64.2-> 64.2  kal   -5.6  tmax 0.10
+  t    n 4590 fark  -1.60±0.85  Es -2.28±0.40  kayıp   0(0s/0m) kurt   1  Q  62.5-> 62.7 R 1.456->1.502  O  27.2-> 27.2  kal   -5.7  tmax 0.11
+  p    n 2700 fark  -1.16±0.37  Es -1.25±0.40  kayıp   0(0s/0m) kurt   0  Q  58.6-> 58.7 R 1.552->1.575  O  34.7-> 34.7  kal   -3.1  tmax 0.14
+  s    n 1350 fark  -4.18±3.96  Es -1.66±0.66  kayıp   1(1s/0m) kurt   0  Q  62.8-> 63.0 R 1.470->1.513  O  22.9-> 22.9  kal  -16.6  tmax 0.09
+  g    n 2160 fark  -2.42±0.57  Es +0.00± nan  kayıp   0(0s/0m) kurt   0  Q  65.2-> 65.5 R 1.555->1.613  O  29.2-> 29.2  kal   +0.0  tmax 0.11
+  h    n 1350 fark  -2.68±3.90  Es -1.33±1.52  kayıp   1(1s/0m) kurt   0  Q  93.0-> 93.1 R 1.813->1.821  O  71.8-> 71.8  kal  -13.3  tmax 0.13
+  all  n32130 fark  -1.14±0.48  Es -0.96±0.14  kayıp   6(5s/1m) kurt   5  Q  76.6-> 76.7 R 1.605->1.624  O  44.2-> 44.2  kal   -5.6  tmax 0.16
+  real n12150 fark  -2.06±0.71  Es -1.77±0.28  kayıp   2(2s/0m) kurt   1  Q  64.2-> 64.4 R 1.524->1.563  O  32.0-> 32.0  kal   -7.5  tmax 0.14
+  kayıplar: ['o:poisson_k3:106:18', 'o:drift_floor:107:22', 'r:R_mid_thi:101:13', 'x:X_2nd_higher:104:11', 's:S_ripple:101:17', 'h:H_broad40:106:23']
+  kurtarmalar: ['o:plateau_noisy:104:5', 'r:R_vlo:106:8', 'x:X_asym:102:11', 'x:X_shoulderL:108:23', 't:T_mid_late:101:24']

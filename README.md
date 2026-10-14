@@ -6,7 +6,7 @@ Ekibin ortak çalışma deposu. Buradaki her şey, projeye katılan birinin sıf
 
 İki çözüm hattı var:
 - **Takım hattı (Murat):** v51a → v58a. Aşağıdaki bölümlerin çoğu bu hattı anlatıyor.
-- **Ayhan hattı (ajan):** v58a üzerine v61 → v62 → v67. Ayrıntılar: `docs/surumler/README_v61_v62_v67.md`. LSX ve Z1C'nin eğitim scriptleri (`lsx.py`, `lsxtrain.py`, `z1ccollect.py`, `z1ctrain.py`) henüz repoda değil; Ayhan'ın bilgisayarında.
+- **Ayhan hattı (ajan):** v58a üzerine v61 → v62 → v67. Ayrıntılar: `docs/surumler/README_v61_v62_v67.md`. LSX ve Z1C'nin eğitim scriptleri `kod/ajan/` altında.
 
 **Dikkat, numara çakışması:** Ayhan hattının v54–v58 dosyaları (ör. `solution_v54_final_birlesik.py`, `solution_v58_F2b_agresif.py`) takım hattının aynı numaralı dosyalarından farklı. Sürümü her zaman tam dosya adıyla anın.
 
@@ -161,11 +161,13 @@ Kütüphaneler:
 
 | Yol | İçerik |
 |---|---|
-| `cozumler/` | Platformda ölçülmüş ana sürümler (v51a, v53a, v54s2, v56b, v57b, v58a) |
+| `cozumler/` | Takım hattı (v51a, v53a, v54s2, v56b, v57b, v58a), baseline'lar (v43a, v44, v45) ve Ayhan hattı (v46–v48, v53a_takim–v68, v73–v77). Skorlar: `docs/platform_skorlari.md` |
 | `kod/` | Değerlendirme, kütüphaneler, toplayıcılar, eğiticiler, kaynak üreticiler (`genNN.py`), arka plan hatları |
 | `modeller/` | Son uzman modelleri (`gbm_es2_L5w2.py`, `gbm_sx_L5.py`) |
 | `docs/analiz_gunlugu.md` | Bütün deneylerin tarihli günlüğü |
 | `docs/surumler/` | Sürüm README'leri (v45–v57; Ayhan hattı: v58_F2b, v61, v62/v64, v61–v67 ablasyonlu) |
+| `docs/ajan/` | Ayhan hattının (ajan) özeti, deney günlüğü, aday README'leri, sonuçları ve eski (v2–v44) belgeler |
+| `kod/ajan/` | Ayhan hattının araçları: LSX, Z1C, Z1b, SX2 eğitimi, değerlendirme, kalibratör (arşiv; yollar düzeltilmeli, bkz. içindeki README) |
 | `docs/platform_skorlari.md` | Gönderilen her dosyanın public skoru |
 
 Eğitim verileri (`*.npz`) büyük olduğu için depoda yok; toplayıcılarla yeniden üretilir.

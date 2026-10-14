@@ -1,0 +1,118 @@
+[süre 347s]
+== j_F_dm0.02.py  vs solution_v43a_rafinekapisi.py  seeds=101..109 cnt=30
+  o    n 8910 fark  +6.85±1.35  Es +7.38±0.46  kayıp   2(2s/0m) kurt   7  Q 106.0->100.1 R 1.841->1.818  O  60.4-> 60.4  kal  +15.0  tmax 0.15
+  r    n 7830 fark  +3.50±0.36  Es +4.06±0.44  kayıp   0(0s/0m) kurt   0  Q  72.6-> 69.4 R 1.389->1.373  O  31.1-> 31.1  kal  +10.2  tmax 0.17
+  x    n 3240 fark  +1.21±2.66  Es +5.01±0.76  kayıp   3(1s/2m) kurt   0  Q  93.6-> 88.1 R 1.885->1.893  O  63.3-> 63.3  kal   -1.9  tmax 0.11
+  t    n 4590 fark  +9.39±2.44  Es +9.06±0.84  kayıp   1(1s/0m) kurt   4  Q  73.5-> 65.4 R 1.452->1.432  O  27.2-> 27.2  kal  +18.8  tmax 0.15
+  p    n 2700 fark  +6.68±2.73  Es +7.24±0.92  kayıp   1(1s/0m) kurt   1  Q  66.0-> 60.4 R 1.561->1.532  O  34.7-> 34.7  kal  +13.1  tmax 0.15
+  s    n 1350 fark +14.98±5.03  Es +11.83±1.42  kayıp   0(0s/0m) kurt   2  Q  75.5-> 65.4 R 1.464->1.435  O  23.0-> 23.0  kal  +29.6  tmax 0.09
+  g    n 2160 fark  +7.86±2.37  Es +0.00± nan  kayıp   1(0s/1m) kurt   0  Q  82.5-> 71.9 R 1.529->1.519  O  29.3-> 29.3  kal   -1.7  tmax 0.10
+  h    n 1350 fark  +0.28±5.37  Es +4.11±3.54  kayıp   2(2s/0m) kurt   1  Q 107.3-> 99.0 R 1.763->1.797  O  69.2-> 69.3  kal   -9.6  tmax 0.14
+  all  n32130 fark  +5.94±0.72  Es +6.61±0.29  kayıp  10(7s/3m) kurt  15  Q  84.8-> 78.8 R 1.607->1.591  O  42.3-> 42.3  kal  +11.2  tmax 0.17
+  real n12150 fark  +8.12±1.44  Es +8.39±0.61  kayıp   5(4s/1m) kurt   8  Q  75.8-> 67.6 R 1.515->1.497  O  31.7-> 31.7  kal  +13.7  tmax 0.15
+  kayıplar: ['o:poisson_k1:104:5', 'o:poisson_k3:109:2', 'x:X_asym:107:10', 'x:X_bumps:105:8', 'x:X_bumps:109:22', 't:T_wide:103:8', 'p:P_drift:102:11', 'g:G_s35_r90:108:12', 'h:H_far160:108:12', 'h:H_broad40:106:13']
+  kurtarmalar: ['o:fgbg_shallow_1st:104:19', 'o:low_light:107:26', 'o:low_light:109:17', 'o:wide_noisy:104:1', 'o:wide_noisy:105:16', 'o:wide_noisy:109:8', 'o:single_snr2:109:17', 't:T_mid_early:108:24', 't:T_wide:104:29', 't:T_wide:107:17', 't:T_mirror:103:2', 'p:P_dips:103:24', 's:S_ripple:104:29', 's:S_ripple:107:27', 'h:H_far120:101:11']
+== j_F_dm0.03.py  vs solution_v43a_rafinekapisi.py  seeds=101..109 cnt=30
+  o    n 8910 fark  +7.04±1.44  Es +7.29±0.46  kayıp   2(2s/0m) kurt   8  Q 106.0->100.1 R 1.841->1.819  O  60.4-> 60.4  kal  +14.8  tmax 0.19
+  r    n 7830 fark  +2.83±0.39  Es +3.43±0.46  kayıp   0(0s/0m) kurt   0  Q  72.6-> 69.5 R 1.389->1.385  O  31.1-> 31.1  kal   +8.6  tmax 0.16
+  x    n 3240 fark  +1.35±2.68  Es +5.24±0.91  kayıp   3(1s/2m) kurt   0  Q  93.6-> 88.1 R 1.885->1.893  O  63.3-> 63.3  kal   -1.3  tmax 0.06
+  t    n 4590 fark  +9.31±2.19  Es +8.41±0.86  kayıp   0(0s/0m) kurt   4  Q  73.5-> 65.5 R 1.452->1.444  O  27.2-> 27.2  kal  +21.0  tmax 0.10
+  p    n 2700 fark  +6.52±2.01  Es +6.04±0.96  kayıp   0(0s/0m) kurt   1  Q  66.0-> 60.5 R 1.561->1.550  O  34.7-> 34.7  kal  +15.1  tmax 0.09
+  s    n 1350 fark +15.40±6.39  Es +10.07±1.48  kayıp   0(0s/0m) kurt   3  Q  75.5-> 65.5 R 1.464->1.462  O  23.0-> 23.0  kal  +25.2  tmax 0.05
+  g    n 2160 fark  +6.07±2.39  Es +0.00± nan  kayıp   1(0s/1m) kurt   0  Q  82.5-> 72.3 R 1.529->1.542  O  29.3-> 29.3  kal   -1.7  tmax 0.06
+  h    n 1350 fark  +1.80±6.24  Es +3.90±3.53  kayıp   2(2s/0m) kurt   2  Q 107.3-> 99.1 R 1.763->1.800  O  69.2-> 69.3  kal  -10.2  tmax 0.08
+  all  n32130 fark  +5.79±0.73  Es +6.11±0.29  kayıp   8(5s/3m) kurt  18  Q  84.8-> 78.9 R 1.607->1.600  O  42.3-> 42.3  kal  +11.0  tmax 0.19
+  real n12150 fark  +7.95±1.43  Es +7.45±0.63  kayıp   3(2s/1m) kurt  10  Q  75.8-> 67.7 R 1.515->1.513  O  31.7-> 31.7  kal  +14.5  tmax 0.10
+  kayıplar: ['o:poisson_k1:104:5', 'o:poisson_k3:109:2', 'x:X_asym:107:10', 'x:X_bumps:105:8', 'x:X_bumps:109:22', 'g:G_s35_r90:108:12', 'h:H_far160:108:12', 'h:H_broad40:106:13']
+  kurtarmalar: ['o:fgbg_shallow_1st:104:19', 'o:plateau_noisy:109:13', 'o:low_light:107:26', 'o:low_light:109:17', 'o:wide_noisy:104:1', 'o:wide_noisy:105:16', 'o:wide_noisy:109:8', 'o:single_snr2:109:17', 't:T_mid_early:108:24', 't:T_wide:104:29', 't:T_wide:107:17', 't:T_mirror:103:2', 'p:P_dips:103:24', 's:S_ripple:104:29', 's:S_ripple:106:16', 's:S_ripple:107:27', 'h:H_far120:101:11', 'h:H_far120:104:20']
+== j_F_dm0.05.py  vs solution_v43a_rafinekapisi.py  seeds=101..109 cnt=30
+  o    n 8910 fark  +7.13±1.36  Es +7.11±0.46  kayıp   1(1s/0m) kurt   8  Q 106.0->100.2 R 1.841->1.822  O  60.4-> 60.4  kal  +16.1  tmax 0.11
+  r    n 7830 fark  +1.37±0.43  Es +1.80±0.51  kayıp   0(0s/0m) kurt   0  Q  72.6-> 69.7 R 1.389->1.412  O  31.1-> 31.1  kal   +4.5  tmax 0.08
+  x    n 3240 fark  +1.95±3.04  Es +5.03±0.91  kayıp   3(1s/2m) kurt   1  Q  93.6-> 88.1 R 1.885->1.895  O  63.3-> 63.2  kal   -1.8  tmax 0.06
+  t    n 4590 fark  +7.94±2.36  Es +6.28±0.92  kayıp   0(0s/0m) kurt   5  Q  73.5-> 65.7 R 1.452->1.477  O  27.2-> 27.2  kal  +15.7  tmax 0.08
+  p    n 2700 fark  +4.88±2.02  Es +4.27±0.99  kayıp   0(0s/0m) kurt   1  Q  66.0-> 60.7 R 1.561->1.577  O  34.7-> 34.7  kal  +10.7  tmax 0.09
+  s    n 1350 fark +13.37±6.42  Es +7.89±1.56  kayıp   0(0s/0m) kurt   3  Q  75.5-> 65.7 R 1.464->1.494  O  23.0-> 23.0  kal  +19.7  tmax 0.05
+  g    n 2160 fark  +5.38±2.70  Es +0.00± nan  kayıp   0(0s/0m) kurt   1  Q  82.5-> 72.9 R 1.529->1.582  O  29.3-> 29.3  kal   +0.0  tmax 0.06
+  h    n 1350 fark  +2.28±5.58  Es +2.06±3.59  kayıp   1(1s/0m) kurt   2  Q 107.3-> 99.5 R 1.763->1.822  O  69.2-> 69.2  kal   -4.8  tmax 0.09
+  all  n32130 fark  +5.07±0.74  Es +4.92±0.31  kayıp   5(3s/2m) kurt  21  Q  84.8-> 79.0 R 1.607->1.620  O  42.3-> 42.3  kal   +9.6  tmax 0.11
+  real n12150 fark  +6.78±1.46  Es +5.45±0.65  kayıp   1(1s/0m) kurt  12  Q  75.8-> 68.0 R 1.515->1.545  O  31.7-> 31.7  kal  +12.1  tmax 0.09
+  kayıplar: ['o:poisson_k3:109:2', 'x:X_asym:107:10', 'x:X_bumps:105:8', 'x:X_bumps:109:22', 'h:H_far160:108:12']
+  kurtarmalar: ['o:fgbg_shallow_1st:104:19', 'o:plateau_noisy:109:13', 'o:low_light:107:26', 'o:low_light:109:17', 'o:wide_noisy:104:1', 'o:wide_noisy:105:16', 'o:wide_noisy:109:8', 'o:single_snr2:109:17', 'x:X_asym:105:0', 't:T_mid_early:108:24', 't:T_wide:104:29', 't:T_wide:106:13', 't:T_wide:107:17', 't:T_mirror:103:2', 'p:P_dips:103:24', 's:S_ripple:104:29', 's:S_ripple:106:16', 's:S_ripple:107:27', 'g:G_s100_r70:102:13', 'h:H_far120:101:11', 'h:H_far120:104:20']
+== j_F_dmf0.02.py  vs solution_v43a_rafinekapisi.py  seeds=101..109 cnt=30
+  o    n 8910 fark  +6.85±1.35  Es +7.38±0.46  kayıp   2(2s/0m) kurt   7  Q 106.0->100.1 R 1.841->1.818  O  60.4-> 60.4  kal  +15.0  tmax 0.11
+  r    n 7830 fark  +3.88±0.31  Es +4.49±0.38  kayıp   0(0s/0m) kurt   0  Q  72.6-> 69.4 R 1.389->1.366  O  31.1-> 31.1  kal  +11.2  tmax 0.09
+  x    n 3240 fark  +1.21±2.66  Es +5.01±0.76  kayıp   3(1s/2m) kurt   0  Q  93.6-> 88.1 R 1.885->1.893  O  63.3-> 63.3  kal   -1.9  tmax 0.06
+  t    n 4590 fark  +9.12±2.21  Es +9.28±0.83  kayıp   1(1s/0m) kurt   3  Q  73.5-> 65.3 R 1.452->1.428  O  27.2-> 27.2  kal  +19.4  tmax 0.08
+  p    n 2700 fark  +7.02±2.72  Es +7.60±0.90  kayıp   1(1s/0m) kurt   1  Q  66.0-> 60.3 R 1.561->1.528  O  34.7-> 34.7  kal  +14.0  tmax 0.10
+  s    n 1350 fark +15.16±5.02  Es +12.07±1.39  kayıp   0(0s/0m) kurt   2  Q  75.5-> 65.3 R 1.464->1.432  O  23.0-> 23.0  kal  +30.2  tmax 0.07
+  g    n 2160 fark  +8.54±2.32  Es +0.00± nan  kayıp   1(0s/1m) kurt   0  Q  82.5-> 71.7 R 1.529->1.512  O  29.3-> 29.3  kal   -1.7  tmax 0.06
+  h    n 1350 fark  +0.32±5.37  Es +4.19±3.54  kayıp   2(2s/0m) kurt   1  Q 107.3-> 99.0 R 1.763->1.795  O  69.2-> 69.3  kal   -9.4  tmax 0.09
+  all  n32130 fark  +6.08±0.70  Es +6.81±0.28  kayıp  10(7s/3m) kurt  14  Q  84.8-> 78.7 R 1.607->1.587  O  42.3-> 42.3  kal  +11.7  tmax 0.11
+  real n12150 fark  +8.24±1.38  Es +8.65±0.61  kayıp   5(4s/1m) kurt   7  Q  75.8-> 67.5 R 1.515->1.493  O  31.7-> 31.7  kal  +14.4  tmax 0.10
+  kayıplar: ['o:poisson_k1:104:5', 'o:poisson_k3:109:2', 'x:X_asym:107:10', 'x:X_bumps:105:8', 'x:X_bumps:109:22', 't:T_wide:103:8', 'p:P_drift:102:11', 'g:G_s35_r90:108:12', 'h:H_far160:108:12', 'h:H_broad40:106:13']
+  kurtarmalar: ['o:fgbg_shallow_1st:104:19', 'o:low_light:107:26', 'o:low_light:109:17', 'o:wide_noisy:104:1', 'o:wide_noisy:105:16', 'o:wide_noisy:109:8', 'o:single_snr2:109:17', 't:T_wide:104:29', 't:T_wide:107:17', 't:T_mirror:103:2', 'p:P_dips:103:24', 's:S_ripple:104:29', 's:S_ripple:107:27', 'h:H_far120:101:11']
+== j_F_dmf0.03.py  vs solution_v43a_rafinekapisi.py  seeds=101..109 cnt=30
+  o    n 8910 fark  +6.79±1.36  Es +7.31±0.46  kayıp   2(2s/0m) kurt   7  Q 106.0->100.1 R 1.841->1.819  O  60.4-> 60.4  kal  +14.8  tmax 0.12
+  r    n 7830 fark  +3.56±0.32  Es +4.24±0.38  kayıp   0(0s/0m) kurt   0  Q  72.6-> 69.4 R 1.389->1.372  O  31.1-> 31.1  kal  +10.6  tmax 0.09
+  x    n 3240 fark  +1.21±2.66  Es +5.01±0.76  kayıp   3(1s/2m) kurt   0  Q  93.6-> 88.1 R 1.885->1.893  O  63.3-> 63.3  kal   -1.9  tmax 0.06
+  t    n 4590 fark  +9.26±1.93  Es +8.88±0.83  kayıp   0(0s/0m) kurt   3  Q  73.5-> 65.4 R 1.452->1.436  O  27.2-> 27.2  kal  +22.2  tmax 0.08
+  p    n 2700 fark  +7.33±1.99  Es +6.92±0.90  kayıp   0(0s/0m) kurt   1  Q  66.0-> 60.4 R 1.561->1.538  O  34.7-> 34.7  kal  +17.3  tmax 0.09
+  s    n 1350 fark +14.08±5.03  Es +10.76±1.41  kayıp   0(0s/0m) kurt   2  Q  75.5-> 65.5 R 1.464->1.450  O  23.0-> 23.0  kal  +26.9  tmax 0.05
+  g    n 2160 fark  +7.33±2.29  Es +0.00± nan  kayıp   1(0s/1m) kurt   0  Q  82.5-> 72.0 R 1.529->1.530  O  29.3-> 29.3  kal   -1.7  tmax 0.06
+  h    n 1350 fark  +1.83±6.24  Es +3.97±3.52  kayıp   2(2s/0m) kurt   2  Q 107.3-> 99.1 R 1.763->1.799  O  69.2-> 69.3  kal  -10.0  tmax 0.09
+  all  n32130 fark  +5.97±0.68  Es +6.51±0.28  kayıp   8(5s/3m) kurt  15  Q  84.8-> 78.8 R 1.607->1.593  O  42.3-> 42.3  kal  +12.0  tmax 0.12
+  real n12150 fark  +8.20±1.30  Es +8.05±0.61  kayıp   3(2s/1m) kurt   8  Q  75.8-> 67.6 R 1.515->1.504  O  31.7-> 31.7  kal  +16.0  tmax 0.09
+  kayıplar: ['o:poisson_k1:104:5', 'o:poisson_k3:109:2', 'x:X_asym:107:10', 'x:X_bumps:105:8', 'x:X_bumps:109:22', 'g:G_s35_r90:108:12', 'h:H_far160:108:12', 'h:H_broad40:106:13']
+  kurtarmalar: ['o:fgbg_shallow_1st:104:19', 'o:low_light:107:26', 'o:low_light:109:17', 'o:wide_noisy:104:1', 'o:wide_noisy:105:16', 'o:wide_noisy:109:8', 'o:single_snr2:109:17', 't:T_wide:104:29', 't:T_wide:107:17', 't:T_mirror:103:2', 'p:P_dips:103:24', 's:S_ripple:104:29', 's:S_ripple:107:27', 'h:H_far120:101:11', 'h:H_far120:104:20']
+== j_F_dmf0.05.py  vs solution_v43a_rafinekapisi.py  seeds=101..109 cnt=30
+  o    n 8910 fark  +6.98±1.27  Es +7.22±0.46  kayıp   1(1s/0m) kurt   7  Q 106.0->100.2 R 1.841->1.820  O  60.4-> 60.4  kal  +16.3  tmax 0.12
+  r    n 7830 fark  +2.98±0.33  Es +3.61±0.39  kayıp   0(0s/0m) kurt   0  Q  72.6-> 69.5 R 1.389->1.383  O  31.1-> 31.1  kal   +9.0  tmax 0.08
+  x    n 3240 fark  +1.13±2.66  Es +4.90±0.76  kayıp   3(1s/2m) kurt   0  Q  93.6-> 88.1 R 1.885->1.894  O  63.3-> 63.3  kal   -2.2  tmax 0.07
+  t    n 4590 fark  +8.62±2.11  Es +7.71±0.84  kayıp   0(0s/0m) kurt   4  Q  73.5-> 65.5 R 1.452->1.456  O  27.2-> 27.2  kal  +19.3  tmax 0.08
+  p    n 2700 fark  +6.32±1.98  Es +5.82±0.89  kayıp   0(0s/0m) kurt   1  Q  66.0-> 60.5 R 1.561->1.555  O  34.7-> 34.7  kal  +14.6  tmax 0.10
+  s    n 1350 fark +12.84±5.03  Es +9.51±1.40  kayıp   0(0s/0m) kurt   2  Q  75.5-> 65.6 R 1.464->1.470  O  23.0-> 23.0  kal  +23.8  tmax 0.05
+  g    n 2160 fark  +7.96±2.52  Es +0.00± nan  kayıp   0(0s/0m) kurt   1  Q  82.5-> 72.2 R 1.529->1.555  O  29.3-> 29.3  kal   +0.0  tmax 0.06
+  h    n 1350 fark  +2.49±5.58  Es +2.47±3.57  kayıp   1(1s/0m) kurt   2  Q 107.3-> 99.4 R 1.763->1.814  O  69.2-> 69.2  kal   -3.8  tmax 0.10
+  all  n32130 fark  +5.72±0.67  Es +5.91±0.28  kayıp   5(3s/2m) kurt  17  Q  84.8-> 78.9 R 1.607->1.604  O  42.3-> 42.3  kal  +12.1  tmax 0.12
+  real n12150 fark  +7.78±1.31  Es +6.86±0.61  kayıp   1(1s/0m) kurt  10  Q  75.8-> 67.8 R 1.515->1.524  O  31.7-> 31.7  kal  +15.6  tmax 0.10
+  kayıplar: ['o:poisson_k3:109:2', 'x:X_asym:107:10', 'x:X_bumps:105:8', 'x:X_bumps:109:22', 'h:H_far160:108:12']
+  kurtarmalar: ['o:fgbg_shallow_1st:104:19', 'o:low_light:107:26', 'o:low_light:109:17', 'o:wide_noisy:104:1', 'o:wide_noisy:105:16', 'o:wide_noisy:109:8', 'o:single_snr2:109:17', 't:T_wide:104:29', 't:T_wide:106:13', 't:T_wide:107:17', 't:T_mirror:103:2', 'p:P_dips:103:24', 's:S_ripple:104:29', 's:S_ripple:107:27', 'g:G_s100_r70:102:13', 'h:H_far120:101:11', 'h:H_far120:104:20']
+== j_45_dmf0.02.py  vs solution_v43a_rafinekapisi.py  seeds=101..109 cnt=30
+  o    n 8910 fark +10.59±2.25  Es +10.62±0.60  kayıp   8(8s/0m) kurt  20  Q 106.0-> 99.3 R 1.841->1.818  O  60.4-> 60.1  kal  +12.8  tmax 0.14
+  r    n 7830 fark +17.52±2.86  Es +12.40±0.72  kayıp   1(0s/1m) kurt  27  Q  72.6-> 66.0 R 1.389->1.367  O  31.1-> 30.6  kal  +27.7  tmax 0.11
+  x    n 3240 fark +13.27±6.01  Es +8.79±1.03  kayıp   6(2s/4m) kurt  17  Q  93.6-> 86.6 R 1.885->1.893  O  63.3-> 63.1  kal   -6.9  tmax 0.09
+  t    n 4590 fark +15.10±2.40  Es +15.82±0.96  kayıp   1(1s/0m) kurt   4  Q  73.5-> 62.2 R 1.452->1.428  O  27.2-> 27.0  kal  +35.7  tmax 0.09
+  p    n 2700 fark +10.32±2.73  Es +11.16±0.93  kayıp   1(1s/0m) kurt   1  Q  66.0-> 58.4 R 1.561->1.526  O  34.7-> 34.7  kal  +22.9  tmax 0.13
+  s    n 1350 fark +19.93±5.03  Es +16.18±1.42  kayıp   0(0s/0m) kurt   2  Q  75.5-> 62.6 R 1.464->1.432  O  23.0-> 22.9  kal  +40.5  tmax 0.08
+  g    n 2160 fark +17.73±3.29  Es +0.00± nan  kayıp   2(0s/2m) kurt   0  Q  82.5-> 64.7 R 1.529->1.513  O  29.3-> 29.2  kal   -3.3  tmax 0.08
+  h    n 1350 fark +30.45±12.64  Es +24.29±4.73  kayıp   3(3s/0m) kurt  15  Q 107.3-> 91.8 R 1.763->1.792  O  69.2-> 68.9  kal  +30.8  tmax 0.11
+  all  n32130 fark +14.88±1.34  Es +12.46±0.37  kayıp  22(15s/7m) kurt  86  Q  84.8-> 76.1 R 1.607->1.587  O  42.3-> 42.1  kal  +19.4  tmax 0.14
+  real n12150 fark +16.75±1.96  Es +15.12±0.71  kayıp   7(5s/2m) kurt  22  Q  75.8-> 63.8 R 1.515->1.492  O  31.7-> 31.7  kal  +28.0  tmax 0.13
+  kayıplar: ['o:single_snr10:109:1', 'o:single_snr4:102:16', 'o:single_snr4:105:24', 'o:hetero:105:15', 'o:single_snr2:103:13', 'o:single_snr2:109:25', 'o:poisson_k1:104:5', 'o:poisson_k3:109:2', 'r:R_2nd_close_near:104:12', 'x:X_asym:107:10', 'x:X_2nd_higher:102:20', 'x:X_2nd_higher:108:9', 'x:X_bumps:105:8', 'x:X_bumps:109:22', 'x:X_lowlight:106:7', 't:T_wide:103:8', 'p:P_drift:102:11', 'g:G_s35_r90:108:12', 'g:G_s60_r70:109:23', 'h:H_far160:108:12', 'h:H_broad40:106:13', 'h:H_broad80:105:19']
+  kurtarmalar: ['o:single_snr10:105:14', 'o:single_snr4:104:29', 'o:single_snr4:105:22', 'o:single_snr4:108:12', 'o:fgbg_shallow_2nd:103:29', 'o:fgbg_shallow_1st:104:19', 'o:low_light:103:27', 'o:low_light:107:26', 'o:low_light:109:17', 'o:wide_noisy:104:1', 'o:wide_noisy:105:16', 'o:wide_noisy:109:8', 'o:single_snr2:101:26', 'o:single_snr2:102:4', 'o:single_snr2:103:26', 'o:single_snr2:108:29', 'o:single_snr2:109:17', 'o:late_weak_snr6:102:9', 'o:late_weak_snr6:105:20', 'o:late_weak_snr6:107:23', 'r:R_lo_tlo:101:27', 'r:R_lo_tlo:101:29', 'r:R_lo_tlo:106:17', 'r:R_lo_thi:102:25', 'r:R_lo_thi:104:0', 'r:R_lo_thi:105:15', 'r:R_lo_thi:106:21', 'r:R_lo_thi:106:28', 'r:R_lo_thi:107:1', 'r:R_narrow:107:19', 'r:R_lo_late:102:18', 'r:R_lo_late:107:1', 'r:D_lo_late:101:11', 'r:D_lo_late:101:20', 'r:D_lo_late:102:23', 'r:D_lo_late:103:3', 'r:D_lo_late:103:11', 'r:D_lo_late:103:12', 'r:D_lo_late:103:20', 'r:D_lo_late:103:26']
+== j_45_dmf0.03.py  vs solution_v43a_rafinekapisi.py  seeds=101..109 cnt=30
+  o    n 8910 fark +10.54±2.25  Es +10.55±0.60  kayıp   8(8s/0m) kurt  20  Q 106.0-> 99.3 R 1.841->1.819  O  60.4-> 60.1  kal  +12.6  tmax 0.14
+  r    n 7830 fark +17.24±2.86  Es +12.17±0.72  kayıp   1(0s/1m) kurt  27  Q  72.6-> 66.1 R 1.389->1.372  O  31.1-> 30.6  kal  +27.1  tmax 0.10
+  x    n 3240 fark +13.27±6.01  Es +8.79±1.03  kayıp   6(2s/4m) kurt  17  Q  93.6-> 86.6 R 1.885->1.893  O  63.3-> 63.1  kal   -6.9  tmax 0.10
+  t    n 4590 fark +15.28±2.15  Es +15.44±0.97  kayıp   0(0s/0m) kurt   4  Q  73.5-> 62.2 R 1.452->1.436  O  27.2-> 27.0  kal  +38.6  tmax 0.10
+  p    n 2700 fark +10.66±2.00  Es +10.51±0.93  kayıp   0(0s/0m) kurt   1  Q  66.0-> 58.5 R 1.561->1.536  O  34.7-> 34.7  kal  +26.3  tmax 0.13
+  s    n 1350 fark +18.92±5.03  Es +14.95±1.43  kayıp   0(0s/0m) kurt   2  Q  75.5-> 62.7 R 1.464->1.450  O  23.0-> 22.9  kal  +37.4  tmax 0.07
+  g    n 2160 fark +16.72±3.27  Es +0.00± nan  kayıp   2(0s/2m) kurt   0  Q  82.5-> 64.8 R 1.529->1.530  O  29.3-> 29.2  kal   -3.3  tmax 0.08
+  h    n 1350 fark +31.98±13.02  Es +24.09±4.72  kayıp   3(3s/0m) kurt  16  Q 107.3-> 91.8 R 1.763->1.795  O  69.2-> 68.9  kal  +30.4  tmax 0.13
+  all  n32130 fark +14.80±1.33  Es +12.18±0.37  kayıp  20(13s/7m) kurt  87  Q  84.8-> 76.1 R 1.607->1.593  O  42.3-> 42.1  kal  +19.8  tmax 0.14
+  real n12150 fark +16.77±1.90  Es +14.55±0.71  kayıp   5(3s/2m) kurt  23  Q  75.8-> 63.9 R 1.515->1.503  O  31.7-> 31.7  kal  +29.7  tmax 0.13
+  kayıplar: ['o:single_snr10:109:1', 'o:single_snr4:102:16', 'o:single_snr4:105:24', 'o:hetero:105:15', 'o:single_snr2:103:13', 'o:single_snr2:109:25', 'o:poisson_k1:104:5', 'o:poisson_k3:109:2', 'r:R_2nd_close_near:104:12', 'x:X_asym:107:10', 'x:X_2nd_higher:102:20', 'x:X_2nd_higher:108:9', 'x:X_bumps:105:8', 'x:X_bumps:109:22', 'x:X_lowlight:106:7', 'g:G_s35_r90:108:12', 'g:G_s60_r70:109:23', 'h:H_far160:108:12', 'h:H_broad40:106:13', 'h:H_broad80:105:19']
+  kurtarmalar: ['o:single_snr10:105:14', 'o:single_snr4:104:29', 'o:single_snr4:105:22', 'o:single_snr4:108:12', 'o:fgbg_shallow_2nd:103:29', 'o:fgbg_shallow_1st:104:19', 'o:low_light:103:27', 'o:low_light:107:26', 'o:low_light:109:17', 'o:wide_noisy:104:1', 'o:wide_noisy:105:16', 'o:wide_noisy:109:8', 'o:single_snr2:101:26', 'o:single_snr2:102:4', 'o:single_snr2:103:26', 'o:single_snr2:108:29', 'o:single_snr2:109:17', 'o:late_weak_snr6:102:9', 'o:late_weak_snr6:105:20', 'o:late_weak_snr6:107:23', 'r:R_lo_tlo:101:27', 'r:R_lo_tlo:101:29', 'r:R_lo_tlo:106:17', 'r:R_lo_thi:102:25', 'r:R_lo_thi:104:0', 'r:R_lo_thi:105:15', 'r:R_lo_thi:106:21', 'r:R_lo_thi:106:28', 'r:R_lo_thi:107:1', 'r:R_narrow:107:19', 'r:R_lo_late:102:18', 'r:R_lo_late:107:1', 'r:D_lo_late:101:11', 'r:D_lo_late:101:20', 'r:D_lo_late:102:23', 'r:D_lo_late:103:3', 'r:D_lo_late:103:11', 'r:D_lo_late:103:12', 'r:D_lo_late:103:20', 'r:D_lo_late:103:26']
+== j_45_dmf0.05.py  vs solution_v43a_rafinekapisi.py  seeds=101..109 cnt=30
+  o    n 8910 fark +10.72±2.19  Es +10.46±0.60  kayıp   7(7s/0m) kurt  20  Q 106.0-> 99.3 R 1.841->1.820  O  60.4-> 60.1  kal  +14.1  tmax 0.14
+  r    n 7830 fark +16.70±2.86  Es +11.58±0.72  kayıp   1(0s/1m) kurt  27  Q  72.6-> 66.1 R 1.389->1.383  O  31.1-> 30.6  kal  +25.6  tmax 0.11
+  x    n 3240 fark +13.20±6.01  Es +8.68±1.03  kayıp   6(2s/4m) kurt  17  Q  93.6-> 86.6 R 1.885->1.894  O  63.3-> 63.1  kal   -7.1  tmax 0.08
+  t    n 4590 fark +14.73±2.31  Es +14.38±0.98  kayıp   0(0s/0m) kurt   5  Q  73.5-> 62.3 R 1.452->1.455  O  27.2-> 27.1  kal  +36.0  tmax 0.10
+  p    n 2700 fark  +9.79±1.99  Es +9.57±0.92  kayıp   0(0s/0m) kurt   1  Q  66.0-> 58.6 R 1.561->1.552  O  34.7-> 34.7  kal  +23.9  tmax 0.13
+  s    n 1350 fark +17.80±5.04  Es +13.84±1.43  kayıp   0(0s/0m) kurt   2  Q  75.5-> 62.8 R 1.464->1.470  O  23.0-> 22.9  kal  +34.6  tmax 0.07
+  g    n 2160 fark +17.67±3.42  Es +0.00± nan  kayıp   1(0s/1m) kurt   1  Q  82.5-> 64.9 R 1.529->1.554  O  29.3-> 29.2  kal   -1.7  tmax 0.09
+  h    n 1350 fark +32.78±12.71  Es +22.85±4.76  kayıp   2(2s/0m) kurt  16  Q 107.3-> 91.9 R 1.763->1.811  O  69.2-> 68.9  kal  +37.2  tmax 0.10
+  all  n32130 fark +14.62±1.32  Es +11.63±0.37  kayıp  17(11s/6m) kurt  89  Q  84.8-> 76.2 R 1.607->1.604  O  42.3-> 42.1  kal  +20.0  tmax 0.14
+  real n12150 fark +16.50±1.91  Es +13.51±0.72  kayıp   3(2s/1m) kurt  25  Q  75.8-> 64.0 R 1.515->1.523  O  31.7-> 31.7  kal  +29.6  tmax 0.13
+  kayıplar: ['o:single_snr10:109:1', 'o:single_snr4:102:16', 'o:single_snr4:105:24', 'o:hetero:105:15', 'o:single_snr2:103:13', 'o:single_snr2:109:25', 'o:poisson_k3:109:2', 'r:R_2nd_close_near:104:12', 'x:X_asym:107:10', 'x:X_2nd_higher:102:20', 'x:X_2nd_higher:108:9', 'x:X_bumps:105:8', 'x:X_bumps:109:22', 'x:X_lowlight:106:7', 'g:G_s60_r70:109:23', 'h:H_far160:108:12', 'h:H_broad80:105:19']
+  kurtarmalar: ['o:single_snr10:105:14', 'o:single_snr4:104:29', 'o:single_snr4:105:22', 'o:single_snr4:108:12', 'o:fgbg_shallow_2nd:103:29', 'o:fgbg_shallow_1st:104:19', 'o:low_light:103:27', 'o:low_light:107:26', 'o:low_light:109:17', 'o:wide_noisy:104:1', 'o:wide_noisy:105:16', 'o:wide_noisy:109:8', 'o:single_snr2:101:26', 'o:single_snr2:102:4', 'o:single_snr2:103:26', 'o:single_snr2:108:29', 'o:single_snr2:109:17', 'o:late_weak_snr6:102:9', 'o:late_weak_snr6:105:20', 'o:late_weak_snr6:107:23', 'r:R_lo_tlo:101:27', 'r:R_lo_tlo:101:29', 'r:R_lo_tlo:106:17', 'r:R_lo_thi:102:25', 'r:R_lo_thi:104:0', 'r:R_lo_thi:105:15', 'r:R_lo_thi:106:21', 'r:R_lo_thi:106:28', 'r:R_lo_thi:107:1', 'r:R_narrow:107:19', 'r:R_lo_late:102:18', 'r:R_lo_late:107:1', 'r:D_lo_late:101:11', 'r:D_lo_late:101:20', 'r:D_lo_late:102:23', 'r:D_lo_late:103:3', 'r:D_lo_late:103:11', 'r:D_lo_late:103:12', 'r:D_lo_late:103:20', 'r:D_lo_late:103:26']

@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "C:\Users\Ayhan\OneDrive - Politecnico di Torino\Masaüstü\focus_hunter_toplu\8_ajan_deneyleri\kod\ev.py", line 136, in <module>
+    ensure(ps, libs, seeds, cnt, int(os.environ.get("JOBS", "14")))
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ayhan\OneDrive - Politecnico di Torino\Masaüstü\focus_hunter_toplu\8_ajan_deneyleri\kod\ev.py", line 65, in ensure
+    hs = {p: sha(p) for p in paths}
+             ~~~^^^
+  File "C:\Users\Ayhan\OneDrive - Politecnico di Torino\Masaüstü\focus_hunter_toplu\8_ajan_deneyleri\kod\ev.py", line 25, in sha
+    return hashlib.sha1(open(path, "rb").read()).hexdigest()[:16]
+                        ~~~~^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '../varyantlar/y_or_poff.py'

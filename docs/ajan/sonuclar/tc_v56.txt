@@ -1,0 +1,1 @@
+SONUC solution_v56_z1w_09.py: sabit min 1819 | 800 dusmanca: ihlal 0, maxQ 199, en yavas 1.216s, bellek 293 KB | kucuk n hata 0 | standalone [(109, 0), (116, 0)] | import True True
