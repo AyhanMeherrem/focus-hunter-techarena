@@ -2,7 +2,13 @@
 
 Ekibin ortak çalışma deposu. Buradaki her şey, projeye katılan birinin sıfırdan bağlam toplamadan kaldığı yerden devam edebilmesi için yazıldı. Ayrıntılı deney günlüğü `docs/analiz_gunlugu.md`, sürüm notları `docs/surumler/`, bütün platform skorları `docs/platform_skorlari.md`.
 
-**Şu anki en iyi:** `cozumler/solution_v58a_tepesonrasi60.py`, public **2321.3**.
+**Şu anki en iyi:** `cozumler/solution_v67_dusukdolgu.py`, public **2373.4** (Ayhan hattı, v58a üzerine kurulu). Takım hattının en iyisi `cozumler/solution_v58a_tepesonrasi60.py`, public 2321.3.
+
+İki çözüm hattı var:
+- **Takım hattı (Murat):** v51a → v58a. Aşağıdaki bölümlerin çoğu bu hattı anlatıyor.
+- **Ayhan hattı (ajan):** v58a üzerine v61 → v62 → v67. Ayrıntılar: `docs/surumler/README_v61_v62_v67.md`. LSX ve Z1C'nin eğitim scriptleri (`lsx.py`, `lsxtrain.py`, `z1ccollect.py`, `z1ctrain.py`) henüz repoda değil; Ayhan'ın bilgisayarında.
+
+**Dikkat, numara çakışması:** Ayhan hattının v54–v58 dosyaları (ör. `solution_v54_final_birlesik.py`, `solution_v58_F2b_agresif.py`) takım hattının aynı numaralı dosyalarından farklı. Sürümü her zaman tam dosya adıyla anın.
 
 ---
 
@@ -30,6 +36,8 @@ Ekibin ortak çalışma deposu. Buradaki her şey, projeye katılan birinin sıf
    - Z1 bandını 0.3–0.5'e genişletmek public'te 0 kurtarma, yalnızca maliyet getirdi.
 4. **Çok tepeli ailelerin kurtarılması public'te ≈ 0 değerinde.** Bu ailelerin kayıpları da public'te nadiren görünüyor.
 5. **o/r kütüphanelerinde (sentetik) görülen kazanç platforma taşınmıyor** (v53b meta-kapısı −2). Kabul ölçütünde t + h (ve p, s, g) önemli. h (`lib8`) platform imzası kütüphanesi.
+   - **Çelişen bulgu (Ayhan hattı, v61–v67):** LSX'in +44'lük public kazancı yerelde neredeyse tamamen **r**'de (`lib2`) görünüyordu; gerçek doku kütüphanelerinde ≈ 0'dı. Yani public set, en azından zayıf/düşük kontrastlı tepeler açısından, r'ye benziyor. Kabul ölçütüne r de eklenmeli.
+7. **Kurtarma için kapıyı gevşetmek public'te net negatif.** Yerelde kayıp/kurtarma oranı 1:2 bile olsa platformda kayıplar gerçek, kurtarmalar çoğunlukla yok: v64 (Z2 0.4) −80.7, v68 (LSX 0.65/0.45) −27.9. **Kural:** r veya gerçek doku kütüphanelerinde tek bir yeni tek tepe kaybı varsa göndermeyin.
 6. **Adım politikası değişiklikleri yeniden eğitimsiz felaket.** Bütün kapılar mevcut adım dağılımıyla eğitildi. Bkz. v57 sondaları ve `pipe58`.
 
 ## 3. Mimari (v58a)
@@ -47,6 +55,19 @@ Kural motoru + katmanlı öğrenilmiş kapılar. Kapıların hepsi platform ağ�
 | Algı zinciri | `perc` (12 sayı) | Heteroskedastisite, σ birimli şablon artığı, CUSUM, eğim t-istatistiği, ikinci tepe belirginliği |
 | Erken durma uzmanı | `esgate` (`gbm_es`, 0.7) | Gevşetilmiş astop (> 0.5, baskınlık ≥ 0.8) + karşı-olgusal veto |
 | Tepe-sonrası durma uzmanı | `sgate` (`gbm_sx`, 0.6) | Her tepe-sonrası adımda "şimdi dur, politikadan iyi mi?" |
+
+**Ayhan hattının v58a'ya eklediği katmanlar (v67):**
+
+| Katman | Fonksiyon / model | Görev | Ablasyonla katkı (r / gerçek, vaka başı) |
+|---|---|---|---|
+| LSX: zayıf tepe durma uzmanı | `lgate` (`gbm_lsx`, 300 ağaç): yalnızca 0.05 ≤ log-baskınlık < 0.4; eşik 0.7, tepeden 100+ uzakta 0.5 | Diğer uzmanların bakmadığı zayıf tepelerde "şimdi dur" | **−36.6** / −0.2 (tek büyük taşıyıcı) |
+| Z1C: sıfır kurtarma | `z1gate` içinde `gbm_z1c` > 0.9, yalnızca ilk durma anında, 150'lik pencere | "Asıl tepe ileride" | −0.4 / −2.8 (0 kayıp, 18 kurtarma) |
+| Z2 eşiği | `dgate` 0.8 → **0.6** | 200+ aşım sıfırlarını önleme | −4.1 / +0.1 |
+| Düşük kontrast dolgusu | `fill46` kontrast eşiği 0.3 → **0.05** | Tepenin solu boş kalmasın, ikinci dönüş olmasın | −4.3 / −0.3 |
+| Rafine ayarları | P 0.0007 → 0.0008, baskınlık marjı 0.01·h → 0.005·h | Daha az rafine okuması | −1.0 / −1.4 |
+| Erken durma uzmanı | `esgate` 0.7 → 0.6 | | +1.2 / −0.0 (tartışmalı) |
+
+Negatif sayı = bileşen çıkarılınca puan düşüyor, yani bileşen faydalı. Ölçüm: v67'den bileşen tek tek çıkarılarak, 6 yeni tohum, 21 420 vaka.
 
 **Kapı eğitim yöntemi (bütün yeni kapılar):**
 1. Mevcut politika altında karar anlarını kaydet.
@@ -70,7 +91,11 @@ Kural motoru + katmanlı öğrenilmiş kapılar. Kapıların hepsi platform ağ�
 | v54s2 | Z1 model bandı 0.5–0.9, sınırlı pencere | 2313.1 |
 | v56b | Algı zinciri + erken durma uzmanı (0.7) | 2317.8 |
 | v57b | Tepe-sonrası durma uzmanı (0.7) | 2320.9 |
-| **v58a** | Aynı, eşik 0.6 | **2321.3** |
+| v58a | Aynı, eşik 0.6 | 2321.3 |
+| v58_F2b_agresif (Ayhan) | S2 + erken durma TA 0.6, baskınlık ≥ 1.2 + rafine ayarı | 2322 |
+| v61_lsx09 (Ayhan) | v58a + LSX + rafine ayarı | 2365.0 |
+| v62_lsxc_dl06 (Ayhan) | LSX eşikleri 0.7/0.5 + Z2 0.6 | 2370.7 |
+| **v67_dusukdolgu (Ayhan)** | + Z1C + es 0.6 + düşük kontrast dolgusu | **2373.4** |
 
 ## 5. Kapanan kaldıraçlar (tekrar denemeyin)
 
@@ -81,6 +106,10 @@ Kural motoru + katmanlı öğrenilmiş kapılar. Kapıların hepsi platform ağ�
 - Dolgu meta-kapısı (v53b −2).
 - Yeniden eğitimsiz adım değişiklikleri (başlangıç adımı, anlamsız bölgede max adım, düz zeminde 3×max).
 - Tepe-sonrası durmada eşik < 0.6: kayıp riski artıyor, kazanç ≤ +0.5.
+- Z2 eşiği 0.4 (v64: **−80.7**): geç tepeli vakalarda tarama asıl tepeyi görmeden dönüyor. Z2 için doğru değer 0.6.
+- LSX eşiklerini 0.65/0.45'e indirmek (v68: **−27.9**): zayıf tepeli bir vakada asıl tepeden önceki tümsekte duruyor.
+- Ayrı eğitilmiş Z1 penceresi, Z1W (v56_z1w_09: 2293): public'teki tek Z1 kurtarma vakasını kaçırdı.
+- Yaklaşma adımını büyütmek, dolgu bütçesini kısmak, ufku kısaltmak, P > 0.0008, LSX'i DAgger ile yeniden eğitmek: hepsi yerelde negatif.
 
 ## 6. Açık kaldıraçlar ve devam eden işler
 
@@ -136,7 +165,7 @@ Kütüphaneler:
 | `kod/` | Değerlendirme, kütüphaneler, toplayıcılar, eğiticiler, kaynak üreticiler (`genNN.py`), arka plan hatları |
 | `modeller/` | Son uzman modelleri (`gbm_es2_L5w2.py`, `gbm_sx_L5.py`) |
 | `docs/analiz_gunlugu.md` | Bütün deneylerin tarihli günlüğü |
-| `docs/surumler/` | Sürüm README'leri (v45–v57) |
+| `docs/surumler/` | Sürüm README'leri (v45–v57; Ayhan hattı: v58_F2b, v61, v62/v64, v61–v67 ablasyonlu) |
 | `docs/platform_skorlari.md` | Gönderilen her dosyanın public skoru |
 
 Eğitim verileri (`*.npz`) büyük olduğu için depoda yok; toplayıcılarla yeniden üretilir.
