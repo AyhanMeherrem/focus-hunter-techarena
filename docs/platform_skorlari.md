@@ -96,8 +96,10 @@ Not: Bu hattın v54–v58 numaraları Murat'ın hattıyla çakışıyor ama dosy
 | solution_v61_lsx09.py | 2365.0 | v58a + LSX (zayıf tepe durma uzmanı) |
 | solution_v62_lsxc_dl06.py | 2370.7 | LSX 0.7/0.5 + Z2 0.6 |
 | solution_v64_z204.py | 2290.0 | Z2 0.4 — felaket, kullanmayın |
-| **solution_v67_dusukdolgu.py** | **2373.4** | **en iyi:** + Z1C + es 0.6 + düşük kontrast dolgusu |
+| solution_v67_dusukdolgu.py | 2373.4 | (önceki en iyi) + Z1C + es 0.6 + düşük kontrast dolgusu |
 | solution_v68_ince.py | 2345.5 | LSX 0.65/0.45 — 1 vaka kaybı, kullanmayın |
+| solution_v78_sayac20_SONDA.py | 2353.9 | sıfır sayacı sondası (v67 + 20 okuma): public sıfır oranı %2.5 (≈2 vaka, N≈80). Bkz. kalibrasyon_raporu.md |
+| **solution_v77_sx2birlesik_06.py** | **2377.2** | **yeni en iyi:** v67 + SX2/SX2b güçlü tepe aşım uzmanı; +3.8 (yerel Es(r) +6.1 → beklenti ≈ +3). Sayaçlı eşi v79 henüz gönderilmedi. |
 
 
 Gönderilmemiş ya da skoru kayıtlı olmayan Ayhan hattı dosyaları (v53a_takim, v55_*, v56_z1w_085, v57_*, v58_F1/F2, v59_*, v60a, v61_lsx08, v62_lsxc, v65_*, v66, v73, v74a/b, v77): skor biliniyorsa buraya ekleyin.
