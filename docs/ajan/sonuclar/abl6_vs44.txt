@@ -1,0 +1,14 @@
+[süre 0s]
+== k_45_d5_pg0.08.py  vs solution_v44_lib8topluluk.py  seeds=101..109 cnt=30
+  o    n 8910 fark  +6.96±1.57  Es +8.30±0.49  kayıp   5(5s/0m) kurt   7  Q 106.1-> 99.7 R 1.841->1.820  O  60.1-> 60.1  kal  +12.2  tmax 0.16
+  r    n 7830 fark  +7.86±0.40  Es +9.19±0.47  kayıp   0(0s/0m) kurt   0  Q  72.5-> 66.1 R 1.389->1.383  O  30.6-> 30.6  kal  +23.0  tmax 0.13
+  x    n 3240 fark  +1.77±3.08  Es +6.36±0.80  kayıp   5(2s/3m) kurt   0  Q  93.7-> 86.9 R 1.885->1.894  O  63.3-> 63.1  kal   -8.5  tmax 0.09
+  t    n 4590 fark +13.13±2.29  Es +13.40±0.90  kayıp   1(1s/0m) kurt   4  Q  73.4-> 62.4 R 1.452->1.455  O  27.1-> 27.1  kal  +29.7  tmax 0.10
+  p    n 2700 fark  +9.66±1.99  Es +9.43±0.91  kayıp   0(0s/0m) kurt   1  Q  65.9-> 58.6 R 1.561->1.552  O  34.7-> 34.7  kal  +23.6  tmax 0.13
+  s    n 1350 fark +17.64±5.04  Es +13.68±1.42  kayıp   0(0s/0m) kurt   2  Q  75.5-> 62.8 R 1.464->1.470  O  22.9-> 22.9  kal  +34.2  tmax 0.07
+  g    n 2160 fark +18.05±2.64  Es +0.00± nan  kayıp   0(0s/0m) kurt   1  Q  82.5-> 65.2 R 1.529->1.554  O  29.2-> 29.2  kal   +0.0  tmax 0.09
+  h    n 1350 fark +11.17±8.80  Es +15.52±4.42  kayıp   3(3s/0m) kurt   5  Q 107.0-> 93.0 R 1.762->1.811  O  68.8-> 68.9  kal   +8.9  tmax 0.11
+  all  n32130 fark  +9.13±0.80  Es +9.73±0.31  kayıp  14(11s/3m) kurt  20  Q  84.8-> 76.4 R 1.607->1.604  O  42.1-> 42.1  kal  +16.9  tmax 0.16
+  real n12150 fark +13.52±1.56  Es +12.34±0.68  kayıp   4(4s/0m) kurt  13  Q  75.8-> 64.2 R 1.515->1.523  O  31.7-> 31.7  kal  +24.6  tmax 0.13
+  kayıplar: ['o:single_snr10:109:1', 'o:single_snr4:102:29', 'o:hetero:105:15', 'o:poisson_k3:109:2', 'o:late_weak_snr6:103:27', 'x:X_lorentz:106:28', 'x:X_asym:107:10', 'x:X_bumps:105:8', 'x:X_bumps:109:12', 'x:X_bumps:109:22', 't:T_lo_any:101:13', 'h:H_far120:104:7', 'h:H_far160:108:12', 'h:H_far220:103:24']
+  kurtarmalar: ['o:fgbg_shallow_1st:104:19', 'o:low_light:107:26', 'o:low_light:109:17', 'o:wide_noisy:104:1', 'o:wide_noisy:105:16', 'o:wide_noisy:109:8', 'o:single_snr2:109:17', 't:T_wide:104:29', 't:T_wide:106:13', 't:T_wide:107:17', 't:T_mirror:103:2', 'p:P_dips:103:24', 's:S_ripple:104:29', 's:S_ripple:107:27', 'g:G_s100_r70:102:13', 'h:H_far120:101:11', 'h:H_far120:104:20', 'h:H_far160:101:2', 'h:H_broad40:101:11', 'h:H_broad80:101:22']

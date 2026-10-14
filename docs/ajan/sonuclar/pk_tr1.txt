@@ -1,0 +1,10 @@
+eğitim olay 966683 pozitif oranı 0.19762002028073683
+[tümü 6196 vaka] M4: T0.9: n1248 yanlış25 kazanç/vaka +5.02 | T0.97: n6 yanlış0 kazanç/vaka +0.00 | T0.99: n0 yanlış0 kazanç/vaka +0.00 | T0.995: n0 yanlış0 kazanç/vaka +0.00 | T0.998: n0 yanlış0 kazanç/vaka +0.00
+[tümü 6196 vaka] M6: T0.9: n884 yanlış16 kazanç/vaka +3.75 | T0.97: n0 yanlış0 kazanç/vaka +0.00 | T0.99: n0 yanlış0 kazanç/vaka +0.00 | T0.995: n0 yanlış0 kazanç/vaka +0.00 | T0.998: n0 yanlış0 kazanç/vaka +0.00
+[tümü 6196 vaka] M8: T0.9: n655 yanlış11 kazanç/vaka +3.19 | T0.97: n0 yanlış0 kazanç/vaka +0.00 | T0.99: n0 yanlış0 kazanç/vaka +0.00 | T0.995: n0 yanlış0 kazanç/vaka +0.00 | T0.998: n0 yanlış0 kazanç/vaka +0.00
+[r 1560 vaka] M4: T0.9: n665 yanlış3 kazanç/vaka +7.66 | T0.97: n3 yanlış0 kazanç/vaka +0.00 | T0.99: n0 yanlış0 kazanç/vaka +0.00 | T0.995: n0 yanlış0 kazanç/vaka +0.00 | T0.998: n0 yanlış0 kazanç/vaka +0.00
+[r 1560 vaka] M6: T0.9: n456 yanlış3 kazanç/vaka +5.75 | T0.97: n0 yanlış0 kazanç/vaka +0.00 | T0.99: n0 yanlış0 kazanç/vaka +0.00 | T0.995: n0 yanlış0 kazanç/vaka +0.00 | T0.998: n0 yanlış0 kazanç/vaka +0.00
+[r 1560 vaka] M8: T0.9: n306 yanlış0 kazanç/vaka +4.61 | T0.97: n0 yanlış0 kazanç/vaka +0.00 | T0.99: n0 yanlış0 kazanç/vaka +0.00 | T0.995: n0 yanlış0 kazanç/vaka +0.00 | T0.998: n0 yanlış0 kazanç/vaka +0.00
+[t 904 vaka] M4: T0.9: n209 yanlış1 kazanç/vaka +7.19 | T0.97: n0 yanlış0 kazanç/vaka +0.00 | T0.99: n0 yanlış0 kazanç/vaka +0.00 | T0.995: n0 yanlış0 kazanç/vaka +0.00 | T0.998: n0 yanlış0 kazanç/vaka +0.00
+[t 904 vaka] M6: T0.9: n148 yanlış0 kazanç/vaka +5.49 | T0.97: n0 yanlış0 kazanç/vaka +0.00 | T0.99: n0 yanlış0 kazanç/vaka +0.00 | T0.995: n0 yanlış0 kazanç/vaka +0.00 | T0.998: n0 yanlış0 kazanç/vaka +0.00
+[t 904 vaka] M8: T0.9: n115 yanlış0 kazanç/vaka +4.99 | T0.97: n0 yanlış0 kazanç/vaka +0.00 | T0.99: n0 yanlış0 kazanç/vaka +0.00 | T0.995: n0 yanlış0 kazanç/vaka +0.00 | T0.998: n0 yanlış0 kazanç/vaka +0.00

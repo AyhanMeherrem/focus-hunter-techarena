@@ -78,3 +78,26 @@
 | solution_v57a_tepesonrasi80.py | 2320.1 |
 | solution_v57b_tepesonrasi70.py | 2320.9 |
 | solution_v58a_tepesonrasi60.py | 2321.3 |
+
+## Ayhan hattı (ajan sürümleri)
+
+Not: Bu hattın v54–v58 numaraları Murat'ın hattıyla çakışıyor ama dosyalar farklı (ör. `v54_final_birlesik` ≠ `v54s2_z1_modelbandi`).
+
+| Dosya | Skor | Not |
+|---|---|---|
+| solution_v46_43aFPguard.py | 2256.0 | v43a + F/P + 2 koruma |
+| solution_v46_45guard_pg05.py | 2256.2 | |
+| solution_v47_yeniguard.py | 2273.7 | |
+| solution_v47_yeniguard_dl08.py | 2276.7 | |
+| solution_v54_final_birlesik.py | 2300.6 | v53a + korumalar + Z2 VEYA |
+| solution_v54_yedek_dl08Z2or.py | 2297.8 | |
+| solution_v56_z1w_09.py | 2293.0 | public'teki Z1 vakasını kaçırdı |
+| solution_v58_F2b_agresif.py | 2322 | S2 + erken durma (TA 0.6, baskınlık 1.2) + rafine ayarı |
+| solution_v61_lsx09.py | 2365.0 | v58a + LSX (zayıf tepe durma uzmanı) |
+| solution_v62_lsxc_dl06.py | 2370.7 | LSX 0.7/0.5 + Z2 0.6 |
+| solution_v64_z204.py | 2290.0 | Z2 0.4 — felaket, kullanmayın |
+| **solution_v67_dusukdolgu.py** | **2373.4** | **en iyi:** + Z1C + es 0.6 + düşük kontrast dolgusu |
+| solution_v68_ince.py | 2345.5 | LSX 0.65/0.45 — 1 vaka kaybı, kullanmayın |
+
+
+Gönderilmemiş ya da skoru kayıtlı olmayan Ayhan hattı dosyaları (v53a_takim, v55_*, v56_z1w_085, v57_*, v58_F1/F2, v59_*, v60a, v61_lsx08, v62_lsxc, v65_*, v66, v73, v74a/b, v77): skor biliniyorsa buraya ekleyin.

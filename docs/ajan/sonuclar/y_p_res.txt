@@ -1,0 +1,14 @@
+[süre 55s]
+== x_dlor0.8.py  vs y_or_poff.py  seeds=101..109 cnt=30
+  o    n 8910 fark  +0.31±0.77  Es +1.05±0.11  kayıp   2(2s/0m) kurt   0(0s)  Q 100.8->100.3 R 1.821->1.821  O  62.2-> 62.2  kal   -0.8 kal2   -2.0  tmax 0.15
+  r    n 7830 fark  +5.17±0.30  Es +5.75±0.36  kayıp   0(0s/0m) kurt   0(0s)  Q  69.2-> 65.9 R 1.387->1.387  O  36.1-> 36.1  kal  +14.4 kal2   +7.2  tmax 0.14
+  x    n 3240 fark  +1.67±0.27  Es +1.43±0.26  kayıp   0(0s/0m) kurt   0(0s)  Q  88.5-> 87.3 R 1.894->1.894  O  64.4-> 64.4  kal   +3.6 kal2   +1.8  tmax 0.10
+  t    n 4590 fark  +5.00±0.30  Es +5.76±0.38  kayıp   0(0s/0m) kurt   0(0s)  Q  65.5-> 62.5 R 1.457->1.456  O  27.2-> 27.2  kal  +14.4 kal2   +7.3  tmax 0.13
+  p    n 2700 fark  +3.35±0.28  Es +3.61±0.30  kayıp   0(0s/0m) kurt   0(0s)  Q  60.6-> 58.7 R 1.555->1.552  O  34.8-> 34.8  kal   +9.0 kal2   +4.5  tmax 0.15
+  s    n 1350 fark  +4.76±0.38  Es +4.12±0.39  kayıp   0(0s/0m) kurt   0(0s)  Q  65.6-> 62.8 R 1.470->1.470  O  22.9-> 22.9  kal  +10.3 kal2   +5.2  tmax 0.08
+  g    n 2160 fark +10.13±0.93  Es +0.00± nan  kayıp   0(0s/0m) kurt   0(0s)  Q  72.2-> 65.2 R 1.556->1.555  O  29.2-> 29.2  kal   +0.0 kal2   +0.0  tmax 0.09
+  h    n 1350 fark  +9.13±3.26  Es +14.19±3.59  kayıp   0(0s/0m) kurt   1(1s)  Q  99.4-> 93.1 R 1.819->1.813  O  72.5-> 72.5  kal  +35.5 kal2  +18.9  tmax 0.13
+  all  n32130 fark  +3.78±0.28  Es +3.92±0.18  kayıp   2(2s/0m) kurt   1(1s)  Q  79.1-> 76.6 R 1.605->1.605  O  44.4-> 44.4  kal   +8.7 kal2   +4.1  tmax 0.15
+  real n12150 fark  +5.98±0.42  Es +5.64±0.41  kayıp   0(0s/0m) kurt   1(1s)  Q  67.9-> 64.3 R 1.526->1.524  O  32.1-> 32.1  kal  +14.1 kal2   +7.2  tmax 0.15
+  kayıplar: ['o:single_snr10:109:1', 'o:hetero:105:15']
+  kurtarmalar: ['h:H_broad40:101:11']

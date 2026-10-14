@@ -1,0 +1,40 @@
+[süre 89s]
+== v53a.py  vs solution_v47_yeniguard_dl08.py  seeds=501..503 cnt=30
+  o    n 2970 fark  +9.35±5.68  Es +7.19±1.43  kayıp   6(6s/0m) kurt  12(11s)  Q  99.4->102.8 R 1.814->1.653  O  60.5-> 60.6  kal  -12.9 kal2  -15.0  tmax 0.16
+  r    n 2610 fark  -5.54±8.53  Es +7.66±0.85  kayıp  19(19s/0m) kurt   5(5s)  Q  65.7-> 65.1 R 1.394->1.230  O  35.8-> 34.9  kal  -94.4 kal2  -93.6  tmax 0.10
+  x    n 1080 fark  +9.37±11.80  Es +7.08±2.52  kayıp   4(4s/0m) kurt   5(3s)  Q  88.1-> 90.8 R 1.887->1.740  O  62.3-> 62.1  kal  -48.7 kal2  -41.0  tmax 0.10
+  t    n 1530 fark +11.05±5.30  Es +11.20±1.58  kayıp   1(0s/1m) kurt   2(2s)  Q  61.3-> 60.8 R 1.448->1.208  O  28.2-> 28.3  kal  +18.0 kal2  +13.4  tmax 0.10
+  p    n  900 fark +11.84±7.27  Es +7.39±2.35  kayıp   0(0s/0m) kurt   2(2s)  Q  58.8-> 58.1 R 1.534->1.368  O  35.5-> 36.0  kal  +18.5 kal2  +12.5  tmax 0.16
+  s    n  450 fark  +9.25±11.10  Es +14.56±3.00  kayıp   1(1s/0m) kurt   0(0s)  Q  62.9-> 64.2 R 1.475->1.134  O  22.3-> 22.3  kal   -0.9 kal2  -14.0  tmax 0.09
+  g    n  720 fark +11.66±8.03  Es +0.00± nan  kayıp   1(0s/1m) kurt   0(0s)  Q  66.6-> 67.2 R 1.542->1.216  O  29.5-> 29.5  kal   -5.0 kal2   -5.5  tmax 0.10
+  h    n  450 fark +24.39±24.32  Es +16.10±8.82  kayıp   2(2s/0m) kurt   5(5s)  Q  94.1-> 88.5 R 1.802->1.757  O  74.3-> 74.1  kal  -19.5 kal2  -28.5  tmax 0.12
+  all  n10710 fark  +6.96±3.28  Es +8.54±0.71  kayıp  34(32s/2m) kurt  31(28s)  Q  76.4-> 77.3 R 1.601->1.412  O  43.9-> 43.7  kal  -32.3 kal2  -29.7  tmax 0.16
+  real n 4050 fark +12.62±4.18  Es +10.88±1.38  kayıp   5(3s/2m) kurt   9(9s)  Q  64.0-> 63.6 R 1.512->1.276  O  32.6-> 32.7  kal   +7.0 kal2   +4.2  tmax 0.16
+  kayıplar: ['o:single_snr4:502:26', 'o:single_snr4:502:29', 'o:low_light:501:8', 'o:monotone_down:501:19', 'o:single_snr2:502:26', 'o:late_weak_snr6:501:12', 'r:R_vlo:502:7', 'r:R_vlo:503:15', 'r:R_mid_early:503:17', 'r:R_lo_early:501:16', 'r:R_lo_early:502:27', 'r:R_vlo_late:501:1', 'r:R_vlo_late:501:14', 'r:R_vlo_late:502:27', 'r:R_vlo_late:503:24', 'r:R_vlo_early:501:27', 'r:R_vlo_early:502:6', 'r:R_vlo_early:502:22', 'r:D_lo_late:501:4', 'r:D_lo_late:501:26', 'r:D_lo_late:501:27', 'r:D_lo_late:502:23', 'r:D_lo_late:503:12', 'r:D_lo_late:503:19', 'r:D_lo_early:502:16', 'x:X_gauss:502:19', 'x:X_shoulderR:503:15', 'x:X_dropout:502:5', 'x:X_lowlight:502:13', 't:T_2nd_higher_far:502:18', 's:S_ripple:502:21', 'g:G_s15_r90:501:10', 'h:H_broad40:502:15', 'h:H_broad80:501:16']
+  kurtarmalar: ['o:single_snr4:501:1', 'o:fgbg_shallow_2nd:502:14', 'o:fgbg_shallow_1st:501:23', 'o:fgbg_shallow_1st:502:5', 'o:plateau_noisy:502:2', 'o:low_light:503:4', 'o:impulsive:503:14', 'o:monotone_up:502:4', 'o:monotone_down:502:21', 'o:wide_noisy:502:24', 'o:wide_noisy:503:21', 'o:late_weak_snr6:502:2', 'r:R_vlo_late:503:0', 'r:R_vlo_early:501:20', 'r:D_lo_late:501:14', 'r:D_lo_late:503:9', 'r:D_lo_early:501:0', 'x:X_shoulderR:501:0', 'x:X_shoulderL:502:0', 'x:X_shoulderL:502:17', 'x:X_1st_higher:501:2', 'x:X_bumps:502:4', 't:T_wide:501:27', 't:T_tex_hi:503:7', 'p:P_dark:503:3', 'p:P_edge0lo:502:27', 'h:H_far120:502:1', 'h:H_far220:501:19', 'h:H_far220:503:27', 'h:H_broad40:502:3', 'h:H_broad80:502:17']
+== v53u.py  vs solution_v47_yeniguard_dl08.py  seeds=501..503 cnt=30
+  o    n 2970 fark  +8.51±4.36  Es +4.57±1.13  kayıp   1(1s/0m) kurt   9(9s)  Q  99.4->105.2 R 1.814->1.670  O  60.5-> 60.8  kal   +6.3 kal2   +5.2  tmax 0.18
+  r    n 2610 fark  +8.96±4.60  Es +5.37±0.78  kayıp   1(1s/0m) kurt   6(6s)  Q  65.7-> 66.7 R 1.394->1.241  O  35.8-> 36.2  kal   +7.5 kal2   +4.5  tmax 0.18
+  x    n 1080 fark +11.62±10.60  Es +5.92±2.15  kayıp   2(2s/0m) kurt   5(2s)  Q  88.1-> 92.8 R 1.887->1.732  O  62.3-> 62.6  kal  -18.4 kal2  -16.9  tmax 0.13
+  t    n 1530 fark  +7.15±2.86  Es +6.49±1.39  kayıp   0(0s/0m) kurt   1(1s)  Q  61.3-> 63.0 R 1.448->1.258  O  28.2-> 28.2  kal  +16.2 kal2   +9.1  tmax 0.12
+  p    n  900 fark  +7.70±7.05  Es +2.91±1.35  kayıp   0(0s/0m) kurt   2(2s)  Q  58.8-> 61.1 R 1.534->1.417  O  35.5-> 35.9  kal   +7.3 kal2   +6.9  tmax 0.15
+  s    n  450 fark  +5.17±11.04  Es +9.86±2.69  kayıp   1(1s/0m) kurt   0(0s)  Q  62.9-> 66.2 R 1.475->1.177  O  22.3-> 22.3  kal  -12.7 kal2  -20.0  tmax 0.10
+  g    n  720 fark  +8.91±2.74  Es +0.00± nan  kayıp   0(0s/0m) kurt   0(0s)  Q  66.6-> 70.0 R 1.542->1.286  O  29.5-> 29.5  kal   +0.0 kal2   +0.0  tmax 0.10
+  h    n  450 fark +18.21±18.18  Es -0.64±2.06  kayıp   0(0s/0m) kurt   4(4s)  Q  94.1-> 95.8 R 1.802->1.771  O  74.3-> 75.2  kal   -1.6 kal2  +12.0  tmax 0.14
+  all  n10710 fark  +8.96±2.28  Es +5.11±0.53  kayıp   5(5s/0m) kurt  27(24s)  Q  76.4-> 79.6 R 1.601->1.437  O  43.9-> 44.2  kal   +4.9 kal2   +2.9  tmax 0.18
+  real n 4050 fark  +8.59±3.07  Es +5.15±0.87  kayıp   1(1s/0m) kurt   7(7s)  Q  64.0-> 66.4 R 1.512->1.326  O  32.6-> 32.8  kal   +8.2 kal2   +5.4  tmax 0.15
+  kayıplar: ['o:late_weak_snr6:501:12', 'r:D_lo_late:501:26', 'x:X_shoulderR:503:15', 'x:X_dropout:501:17', 's:S_ripple:502:21']
+  kurtarmalar: ['o:single_snr4:501:1', 'o:fgbg_shallow_1st:501:23', 'o:fgbg_shallow_1st:502:5', 'o:plateau_noisy:502:2', 'o:low_light:503:4', 'o:impulsive:503:14', 'o:monotone_down:502:21', 'o:wide_noisy:502:24', 'o:late_weak_snr6:502:2', 'r:R_lo_thi:503:15', 'r:R_vlo_late:503:0', 'r:R_vlo_early:501:20', 'r:D_lo_late:501:14', 'r:D_lo_late:503:9', 'r:D_lo_early:501:0', 'x:X_shoulderR:501:0', 'x:X_shoulderL:502:0', 'x:X_1st_higher:501:2', 'x:X_1st_higher:501:22', 'x:X_bumps:502:4', 't:T_tex_hi:503:7', 'p:P_dark:503:3', 'p:P_edge0lo:502:27', 'h:H_far120:502:1', 'h:H_far220:501:19', 'h:H_far220:503:27', 'h:H_broad80:502:17']
+== x_dlor0.8.py  vs solution_v47_yeniguard_dl08.py  seeds=501..503 cnt=30
+  o    n 2970 fark  +2.81±2.76  Es +0.00±0.00  kayıp   0(0s/0m) kurt   4(4s)  Q  99.4-> 99.5 R 1.814->1.814  O  60.5-> 60.8  kal   +0.0 kal2   +1.9  tmax 0.17
+  r    n 2610 fark  +3.52±4.32  Es +0.00±0.00  kayıp   1(1s/0m) kurt   5(5s)  Q  65.7-> 65.6 R 1.394->1.394  O  35.8-> 36.1  kal   -6.0 kal2   -2.8  tmax 0.10
+  x    n 1080 fark  +3.50±4.87  Es +0.00±0.00  kayıp   0(0s/0m) kurt   2(1s)  Q  88.1-> 88.2 R 1.887->1.887  O  62.3-> 62.6  kal   +0.0 kal2   +1.3  tmax 0.08
+  t    n 1530 fark  +0.00±0.00  Es +0.00±0.00  kayıp   0(0s/0m) kurt   0(0s)  Q  61.3-> 61.3 R 1.448->1.448  O  28.2-> 28.2  kal   +0.0 kal2   +0.0  tmax 0.10
+  p    n  900 fark  +2.59±5.08  Es +0.00±0.00  kayıp   0(0s/0m) kurt   1(1s)  Q  58.8-> 58.8 R 1.534->1.534  O  35.5-> 35.7  kal   +0.0 kal2   +1.6  tmax 0.14
+  s    n  450 fark  +0.00±0.00  Es +0.00±0.00  kayıp   0(0s/0m) kurt   0(0s)  Q  62.9-> 62.9 R 1.475->1.475  O  22.3-> 22.3  kal   +0.0 kal2   +0.0  tmax 0.07
+  g    n  720 fark  +0.00±0.00  Es +0.00± nan  kayıp   0(0s/0m) kurt   0(0s)  Q  66.6-> 66.6 R 1.542->1.542  O  29.5-> 29.5  kal   +0.0 kal2   +0.0  tmax 0.08
+  h    n  450 fark  +8.62±11.91  Es +0.00±0.00  kayıp   0(0s/0m) kurt   2(2s)  Q  94.1-> 94.0 R 1.802->1.803  O  74.3-> 75.3  kal   +0.0 kal2   +6.4  tmax 0.10
+  all  n10710 fark  +2.57±1.54  Es +0.00±0.00  kayıp   1(1s/0m) kurt  14(13s)  Q  76.4-> 76.4 R 1.601->1.601  O  43.9-> 44.1  kal   -1.6 kal2   +0.4  tmax 0.17
+  real n 4050 fark  +1.53±1.74  Es +0.00±0.00  kayıp   0(0s/0m) kurt   3(3s)  Q  64.0-> 64.1 R 1.512->1.513  O  32.6-> 32.7  kal   +0.0 kal2   +1.1  tmax 0.14
+  kayıplar: ['r:D_lo_late:501:26']
+  kurtarmalar: ['o:fgbg_shallow_1st:501:23', 'o:fgbg_shallow_1st:502:5', 'o:low_light:503:4', 'o:monotone_down:502:21', 'r:R_vlo_late:503:0', 'r:R_vlo_early:501:20', 'r:D_lo_late:501:14', 'r:D_lo_late:503:9', 'r:D_lo_early:501:0', 'x:X_shoulderL:502:0', 'x:X_1st_higher:501:22', 'p:P_edge0lo:502:27', 'h:H_far120:502:1', 'h:H_broad80:502:17']

@@ -1,0 +1,19 @@
+C:\Users\Ayhan\AppData\Local\Programs\Python\Python313\Lib\site-packages\numpy\_core\_methods.py:219: RuntimeWarning: Degrees of freedom <= 0 for slice
+  ret = _var(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+C:\Users\Ayhan\AppData\Local\Programs\Python\Python313\Lib\site-packages\numpy\_core\_methods.py:178: RuntimeWarning: invalid value encountered in divide
+  arrmean = um.true_divide(arrmean, div, out=arrmean,
+C:\Users\Ayhan\AppData\Local\Programs\Python\Python313\Lib\site-packages\numpy\_core\_methods.py:211: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+[süre 185s]
+== v60_f1.py  vs v58a.py  seeds=801..806 cnt=30
+  o    n 5940 fark  -4.16±2.88  Es +1.59±0.15  kayýp  14(14s/0m) kurt   0(0s)  Q 103.5->102.6 R 1.673->1.672  O  56.4-> 56.4  kal  -32.1 kal2  -32.3  tmax 0.55
+  r    n 5220 fark  +1.18±0.82  Es +1.80±0.14  kayýp   1(1s/0m) kurt   0(0s)  Q  64.1-> 63.0 R 1.245->1.240  O  32.0-> 32.0  kal   +1.5 kal2   -0.5  tmax 0.36
+  x    n 2160 fark  -1.10±3.52  Es +2.11±0.35  kayýp   3(3s/0m) kurt   0(0s)  Q  89.7-> 88.4 R 1.726->1.724  O  63.9-> 63.9  kal  -19.6 kal2  -17.6  tmax 0.48
+  t    n 3060 fark  +1.60±0.18  Es +1.89±0.23  kayýp   0(0s/0m) kurt   0(0s)  Q  62.1-> 60.9 R 1.198->1.193  O  29.7-> 29.7  kal   +4.7 kal2   +2.4  tmax 0.58
+  p    n 1800 fark  +0.25±2.59  Es +1.67±0.25  kayýp   1(1s/0m) kurt   0(0s)  Q  59.0-> 57.9 R 1.375->1.369  O  35.9-> 35.9  kal   -3.3 kal2   -6.0  tmax 0.74
+  s    n  900 fark  +1.58±0.25  Es +1.70±0.30  kayýp   0(0s/0m) kurt   0(0s)  Q  64.8-> 63.5 R 1.136->1.134  O  27.1-> 27.1  kal   +4.2 kal2   +2.1  tmax 0.53
+  g    n 1440 fark  +2.85±0.74  Es +0.00± nan  kayýp   0(0s/0m) kurt   0(0s)  Q  65.8-> 64.3 R 1.225->1.213  O  30.9-> 30.9  kal   +0.0 kal2   +0.0  tmax 0.46
+  h    n  900 fark  +3.74±1.92  Es +6.57±3.34  kayýp   0(0s/0m) kurt   0(0s)  Q  89.2-> 86.3 R 1.741->1.731  O  67.4-> 67.4  kal  +16.4 kal2   +8.3  tmax 0.78
+  all  n21420 fark  -0.31±0.93  Es +1.92±0.14  kayýp  19(19s/0m) kurt   0(0s)  Q  77.4-> 76.2 R 1.421->1.417  O  42.5-> 42.5  kal  -10.1 kal2  -10.5  tmax 0.78
+  real n 8100 fark  +1.76±0.63  Es +2.26±0.36  kayýp   1(1s/0m) kurt   0(0s)  Q  64.3-> 63.0 R 1.278->1.272  O  33.9-> 33.9  kal   +3.3 kal2   +1.0  tmax 0.78
+  kayýplar: ['o:fgbg_first_higher:806:27', 'o:clipped_floor:804:14', 'o:clipped_floor:805:14', 'o:clipped_floor:806:26', 'o:early_peak:804:2', 'o:hetero:801:11', 'o:hetero:801:18', 'o:hetero:803:19', 'o:hetero:804:27', 'o:hetero:805:1', 'o:poisson_k1:806:5', 'o:poisson_k3:801:4', 'o:poisson_k3:803:7', 'o:poisson_k3:806:2', 'r:R_wide:801:1', 'x:X_dropout:802:7', 'x:X_drift:804:11', 'x:X_lowlight:803:1', 'p:P_dark:804:15']
