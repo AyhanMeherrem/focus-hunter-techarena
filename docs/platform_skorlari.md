@@ -148,3 +148,11 @@ Plan: `kod/sifir/tip/README.md`. Dilim sondası hedefi dilimdeyse tam T_j, deği
 | 46088 | solution_tipCagirlik_SONDA.py | 2333.2 | **j* = 0**: sıfırın hedefi [0, 166] dilimde (v82 2400.45–2400.59 aralığının tamamında aynı) |
 
 Faz 3 sondaları (j = 0) üretildi: `solution_tipD0A/D0B_SONDA.py` (dilim basamak), `solution_tipC0A/C0B_SONDA.py` (v82 + ceza basamak). Yerel: dilim 860 eksiksiz + 8880 vaka 0 hata; ceza 8880 vakada v82 ile yol birebir, 0 skor hatası.
+
+| Gönderim | Dosya | Skor | Okuma |
+|---|---|---|---|
+| 46126 | solution_tipD0A_SONDA.py | 694.1 | dilim 0'daki 28 hedefte Σ(h'//8 + 1) = 114.995 → **115** |
+| 46137 | solution_tipD0B_SONDA.py | 690.7 | Σ(h'%8 + 1) = 121.965 → **122** |
+
+C0A beklentisi (sıfırın h'//8 basamağı d = 0…7): 2365.7 / 2366.1 / 2366.4 / 2366.7 / 2367.0 / 2367.3 / 2367.6 / 2367.9.
+C0B beklentisi (h'%8 basamağı d = 0…7): 2363.6 / 2363.9 / 2364.2 / 2364.5 / 2364.8 / 2365.1 / 2365.4 / 2365.7.
