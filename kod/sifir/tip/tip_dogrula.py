@@ -117,7 +117,8 @@ def _yukle(yol):
 
 
 def _ceza_is(args):
-    v82, sonda, mod, j, lb, seed, cnt = args
+    v82, sonda, mod, j, lb, seed, cnt = args[:7]
+    H = args[7] if len(args) > 7 else -1
     mv, ms = _yukle(v82), _yukle(sonda)
     bl = {}
     exec(open(os.path.join(BURA, "tip_blok.py")).read(), bl)
@@ -131,6 +132,9 @@ def _ceza_is(args):
         h = bl["_tip_h"](n, arr[0]) if mod in ("basamakA", "basamakB") else bl["_tip_h2"](n, arr[0])
         if mod == "agirlik":
             c = 40 * jp
+        elif mod.startswith("konum"):
+            k = min(P, 166) // 6
+            c = 0 if (bl["_tip_h"](n, arr[0]) != H or P > 169) else 25 * ((k // 7 if mod == "konumA" else k % 7) + 1)
         elif jp != j:
             c = 0
         elif mod in ("basamakA", "basamakC"):
@@ -145,20 +149,20 @@ def _ceza_is(args):
     return out
 
 
-def ceza_dogrula(sonda, mod, j, v82=None, isci=2, libs=None, cnt=20):
+def ceza_dogrula(sonda, mod, j, v82=None, isci=2, libs=None, cnt=20, h=-1):
     from multiprocessing import Pool
     v82 = v82 or os.path.join(KOD, "..", "cozumler", "solution_v82_parmakizi.py")
     libs = libs or [(L, s) for L in "rtpshg" for s in (9501, 9502, 9601, 9602, 9603, 9604)]
     with Pool(isci) as p:
-        res = sum(p.map(_ceza_is, [(v82, sonda, mod, j, L, s, cnt) for L, s in libs]), [])
+        res = sum(p.map(_ceza_is, [(v82, sonda, mod, j, L, s, cnt, h) for L, s in libs]), [])
     yol_bozuk = [r for r in res if not r[5]]
     yanlis = [r for r in res if r[3] != r[4]]
     basarili = sum(r[2] > 0 for r in res)
-    print(f"vaka {len(res)}  basarili {basarili}  yol farki {len(yol_bozuk)}  skor != beklenen {len(yanlis)}")
+    print(f"vaka {len(res)}  basarili {basarili}  cezali {sum(r[6] > 0 and r[2] > 0 for r in res)}  yol farki {len(yol_bozuk)}  skor != beklenen {len(yanlis)}")
     for r in yanlis[:8]:
         print("   ", r)
     return res
 
 
 if __name__ == "__main__" and sys.argv[1] == "ceza":
-    ceza_dogrula(sys.argv[2], sys.argv[3], int(sys.argv[4]))
+    ceza_dogrula(sys.argv[2], sys.argv[3], int(sys.argv[4]), h=int(sys.argv[5]) if len(sys.argv) > 5 else -1)

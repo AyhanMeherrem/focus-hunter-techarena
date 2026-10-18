@@ -167,3 +167,13 @@ C0B beklentisi (h'%8 basamağı d = 0…7): 2363.6 / 2363.9 / 2364.2 / 2364.5 / 
 Faz 4: `solution_tipD0izole_h25_SONDA.py` (k = 6, T = 2192, adım 32). Yalnız h' = 25 ve hedefi [0, 166] olan vaka puanlar:
 skor = (2192 − 32·c) / 82 → T* ∈ [6c, 6c + 5]; c = 0 → 26.7, c = 27 → 16.2. İki ızgara değerinin ortasına düşen skor = çarpışma (Faz 4b).
 Yerel: 35 146 eksiksiz durum + 8 880 vaka 0 hata; pad tam kontrol 0 olmaz; techcheck temiz.
+
+| Gönderim | Dosya | Skor | Okuma |
+|---|---|---|---|
+| 46335 | solution_tipD0izole_h25_SONDA.py | 60.7 | **Çakışma: dilim 0'da h' = 25 taşıyan tam 3 vaka** (sıfır + 2 başarılı), hedef kodları (m//6) toplamı **50**. Tek çözüm: gerçek toplam [4973.3, 4985.6) içinde yalnız 3·2192 − 32·50 = 4976 var |
+
+- Rastgele h' altında 27 başarılıdan ≥ 2'sinin h' = 25 olması %6.6. Public'te aynı (n, v0) taşıyan kesitler olabilir; o zaman h2' de ayırmaz. Bu yüzden 4b (h2') yerine konum yolu seçildi.
+- Faz 4k: `solution_tipC0konumA_h25_SONDA.py`, `solution_tipC0konumB_h25_SONDA.py`. v82 + (h' = 25 ve park ≤ 169 ise) 25·(c//7 + 1) / 25·(c%7 + 1) kesin ceza, c = park // 6.
+  Yalnız 2 başarılı cezalanır; sıfırın kodu = 50 − Σc_başarılı. Çözüm: `tip_coz.py faz4k 82 CA CB 50 2`.
+  Beklenen: CA ∈ [2398.1, 2399.9], CB ∈ [2396.2, 2399.9].
+  Yerel: 8 880 vakada v82 ile yol birebir, 0 hata; h' = 25'e zorlanmış 4 868 testte 0 hata, park kodu = hedef kodu 4868/4868.

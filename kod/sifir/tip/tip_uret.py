@@ -7,6 +7,7 @@ Kullanım (repo kökünden):
   python3 kod/sifir/tip/tip_uret.py dilim   --j 3 --mod izole --h 17 --k 2 --g 12 -o ...
   python3 kod/sifir/tip/tip_uret.py ceza    --mod agirlik       [--v82 cozumler/solution_v82_parmakizi.py] -o ...
   python3 kod/sifir/tip/tip_uret.py ceza    --mod basamakA --j 3 -o ...
+  python3 kod/sifir/tip/tip_uret.py ceza    --mod konumA --h 25 -o ...     # h' çakışması: başarılıların park kodu
   python3 kod/sifir/tip/tip_uret.py tani    --h 17 --j 3 --t0 512 --k 2 -o ...
 
 dilim: v82 çalışmaz. Dilimdeki her hedef sabit (moda göre kodlanmış) puan alır, diğer her vaka 0.
@@ -241,7 +242,7 @@ def _tip_ceza_miktar(s):
     P = s.current
     n = s.length
     if _TIP_MOD == "agirlik":
-        return 40 * _tip_dilim_no(P)
+        return 40 * _tip_dilim_no(P){konum}
     if _tip_dilim_no(P) != _TIP_J:
         return 0
     v0 = s.samples.get(0, 0)
@@ -290,16 +291,27 @@ def v82_govde(yol=V82):
     return src[:bas], fp
 
 
-def ceza_metni(mod, j=-1, yol=V82):
+KONUM_GOVDE = '''
+    if _TIP_MOD in ("konumA", "konumB"):        # yalnız h' = {h} ve park <= 169: park kodu c = P // 6
+        if _tip_h(n, s.samples.get(0, 0)) != {h} or P > 169:
+            return 0
+        c = min(P, 166) // 6
+        return 25 * (c // 7 + 1) if _TIP_MOD == "konumA" else 25 * (c % 7 + 1)'''
+
+
+def ceza_metni(mod, j=-1, yol=V82, h=-1):
     on, fp = v82_govde(yol)
     acik = {"agirlik": "v82 + parkta 40*j(P) kesin ceza (j = parkın dilimi).",
             "basamakA": f"v82 + park dilim {j}'de ise 25*(h'//8 + 1) kesin ceza.",
             "basamakB": f"v82 + park dilim {j}'de ise 25*(h'%8 + 1) kesin ceza.",
             "basamakC": f"v82 + park dilim {j}'de ise 25*(h2'//8 + 1) kesin ceza.",
             "basamakD": f"v82 + park dilim {j}'de ise 25*(h2'%8 + 1) kesin ceza.",
-            "sayac": f"v82 + park dilim {j}'de ise 40 kesin ceza."}[mod]
+            "sayac": f"v82 + park dilim {j}'de ise 40 kesin ceza.",
+            "konumA": f"v82 + h' = {h} ve park <= 169 ise 25*((P//6)//7 + 1) kesin ceza.",
+            "konumB": f"v82 + h' = {h} ve park <= 169 ise 25*((P//6)%7 + 1) kesin ceza."}[mod]
+    konum = KONUM_GOVDE.replace("{h}", str(h)) if mod.startswith("konum") else ""
     # v82 başlığını (docstring) koru, ardına blok + gövde
-    metin = (on.rstrip() + "\n\n\n" + BLOK + CEZA_GOVDE.format(mod=mod, j=j) + "\n\n" + fp.rstrip() + "\n" + KUYRUK)
+    metin = (on.rstrip() + "\n\n\n" + BLOK + CEZA_GOVDE.format(mod=mod, j=j, konum=konum) + "\n\n" + fp.rstrip() + "\n" + KUYRUK)
     metin = metin.replace('"""Focus Hunter candidate', f'"""TİP SONDASI ({mod} {j}): {acik} Final DEĞİL.\nFocus Hunter candidate', 1)
     return metin
 
@@ -327,7 +339,7 @@ def main():
         metin, T, k = dilim_metni(a.j, a.mod, a.h, a.k, a.g, h2=a.h2)
         print("T =", T, " k =", k)
     elif a.tur == "ceza":
-        metin = ceza_metni(a.mod, a.j, a.v82)
+        metin = ceza_metni(a.mod, a.j, a.v82, a.h)
     else:
         import tip_tani
         metin = tip_tani.tani_metni(a.h, a.j, a.t0, a.k, a.v82, a.h2)

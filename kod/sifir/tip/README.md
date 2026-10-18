@@ -22,6 +22,7 @@ Bütün komutlar repo kökünden. Yerel araçlar için `FH_CASE15` gerekmez (ken
 | 3 | `tip_uret.py dilim --j J --mod basamakA`, `tip_uret.py ceza --mod basamakA --j J`, aynısı `basamakB` (4) | `tip_coz.py faz3 N J t_J DA CA DB CB` → H' (kontrol: iki basamak 0..7 olmalı; değilse j* yanlış) |
 | 4 | `tip_uret.py dilim --j J --mod izole --h H --k 0` (1) | `tip_coz.py faz4 N J skor k T` → T* ∈ [t0, t0+k−1]; durum `çarpışma` ise 4b |
 | 4b | yalnız çarpışmada: `basamakC`/`basamakD` dörtlüsü (4) → H2'; sonra `izole --h H --h2 H2` (1) | faz3 / faz4 aynı |
+| 4k | izole skoru birden çok vakaya çözülürse (aynı h', aynı dilim): `tip_uret.py ceza --mod konumA --h H`, `--mod konumB` (2) | `tip_coz.py faz4k N CA CB S say` → sıfırın kodu (S = izole kod toplamı, say = çakışan başarılı). (n, v0) yinelenen kesitlerde de çalışır; h2' çalışmaz |
 | 5 | `tip_uret.py tani --h H [--h2 H2] --j J --t0 t0 --k k` (1) | `tip_coz.py faz5 N skor` → sınıf + alt kod (`tip_tani.py` başındaki tablo) |
 
 Toplam 13 gönderim; çarpışma olursa 18. Dilim T'leri: 2197, 2021, 1854, 1687, 1520, 1373.

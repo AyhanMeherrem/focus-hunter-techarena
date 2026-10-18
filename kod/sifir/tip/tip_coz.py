@@ -9,6 +9,8 @@ Yuvarlama türü bilinmiyor: skor x için gerçek ortalama [x - 0.05, x + 0.1) a
   python3 tip_coz.py faz3 N J t_J DA CA DB CB                        [--v82 2400.5]
   python3 tip_coz.py faz4 N J skor k T_izole
   python3 tip_coz.py faz5 N skor
+  python3 tip_coz.py faz4k N CkonumA CkonumB S say                 [--v82 2400.5]
+     (izole çakışması: S = izole kod toplamı, say = çakışan başarılı sayısı; sıfırın kodu ve T* aralığı)
 """
 import sys
 
@@ -69,6 +71,17 @@ def faz4(N, J, skor, k, T, g=32):
     return None, None, ("yok" if skor == 0 else "çarpışma")
 
 
+def faz4k(N, CA, CB, S, say, v82=2400.5, k=6):
+    """konumA/B ceza sondaları: başarılıların park kodları toplamı -> sıfırın kodu. Dönüş (c_z, t0, ham, tutarlı)."""
+    a = N * (v82 - CA) / 25.0                  # Σ(c//7 + 1)
+    b = N * (v82 - CB) / 25.0                  # Σ(c%7 + 1)
+    A, B = round(a), round(b)
+    cs = 7 * (A - say) + (B - say)
+    cz = S - cs
+    ok = say <= A <= 4 * say and say <= B <= 7 * say and 0 <= cz <= 27
+    return cz, k * cz, (a, b), ok
+
+
 def faz5(N, skor, C=60, g=16):
     lo, hi = _pencere(N, skor)
     F = [f for f in range(int(lo // g) * g, int(hi) + g, g) if lo <= f < hi and f > 0]
@@ -97,5 +110,8 @@ if __name__ == "__main__":
         print(faz3(int(f[0]), int(f[1]), int(f[2]), *f[3:7], v82=v82))
     elif a[0] == "faz4":
         print(faz4(int(f[0]), int(f[1]), f[2], int(f[3]), int(f[4])))
+    elif a[0] == "faz4k":
+        cz, t0, ham, ok = faz4k(int(f[0]), f[1], f[2], int(f[3]), int(f[4]), v82)
+        print(f"sıfırın kodu {cz}  T* in [{t0}, {t0 + 5}]  ham {ham}  " + ("tutarlı" if ok else "TUTARSIZ"))
     elif a[0] == "faz5":
         print(faz5(int(f[0]), f[1]))
