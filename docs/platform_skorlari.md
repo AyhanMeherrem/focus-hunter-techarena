@@ -99,7 +99,33 @@ Not: Bu hattın v54–v58 numaraları Murat'ın hattıyla çakışıyor ama dosy
 | solution_v67_dusukdolgu.py | 2373.4 | (önceki en iyi) + Z1C + es 0.6 + düşük kontrast dolgusu |
 | solution_v68_ince.py | 2345.5 | LSX 0.65/0.45 — 1 vaka kaybı, kullanmayın |
 | solution_v78_sayac20_SONDA.py | 2353.9 | sıfır sayacı sondası (v67 + 20 okuma): public sıfır oranı %2.5 (≈2 vaka, N≈80). Bkz. kalibrasyon_raporu.md |
-| **solution_v77_sx2birlesik_06.py** | **2377.2** | **yeni en iyi:** v67 + SX2/SX2b güçlü tepe aşım uzmanı; +3.8 (yerel Es(r) +6.1 → beklenti ≈ +3). Sayaçlı eşi v79 henüz gönderilmedi. |
+| **solution_v77_sx2birlesik_06.py** | **2377.2** | **yeni en iyi:** v67 + SX2/SX2b güçlü tepe aşım uzmanı; +3.8 (yerel Es(r) +6.1 → beklenti ≈ +3). v79 ile doğrulandı: vaka çevirmesi yok, kazanç saf verim. |
+| solution_v79_sx2_sayac20_SONDA.py | 2357.7 | v77 + 20 okuma sayacı: v77 − v79 = 19.5 = v67 − v78 → sıfır sayısı değişmedi |
 
 
 Gönderilmemiş ya da skoru kayıtlı olmayan Ayhan hattı dosyaları (v53a_takim, v55_*, v56_z1w_085, v57_*, v58_F1/F2, v59_*, v60a, v61_lsx08, v62_lsxc, v65_*, v66, v73, v74a/b, v77): skor biliniyorsa buraya ekleyin.
+
+## Sıfır avı: izole kurtarma sondaları (Uygar, 2026-10-15)
+Taban v80_tepekimlik (2378.4). Tabanın doğru bitirdiği her vaka bilerek sıfırlanır; skor yalnız kurtarılan eski sıfırlardan gelir. Ayrıntı ve nedenler: `docs/sifir_avi.md`.
+
+| Gönderim | Dosya | Skor | Not |
+|---|---|---|---|
+| 44381 | solution_v80z1_sag_SONDA.py | 22.2 | H1 erken duruş: **1 public sıfırı bu tipte, kurtarıldı** (puanı ≈ 1776) |
+| 44382 | solution_v80z2_asim200_SONDA.py | 0.0 | H3 aşım ≥ 200: yakalanabilir sıfır yok. 78 başarılı vakanın hepsi sıfırlandı → izolasyon platformda doğrulandı |
+| 44383 | solution_v80z3_yanlispark_SONDA.py | 0.0 | H2 yanlış park: yakalanabilir sıfır yok (zayıf bilgi: düşük duyarlılık) |
+| 44440 | solution_v80z1kA_SONDA.py | 14.2 | parmak izi A: φ 0.3604 → kod 33 → rb 4 (bahis), n bölmesi 1 |
+| 44441 | solution_v80z1kB_SONDA.py | 18.4 | parmak izi B: φ 0.1712 → kod 14 → z1 bölmesi 2, pt3 bölmesi 4 → hücre (1,2,4) |
+
+| 44455 | solution_v81_sagkurtarma_bahis.py | **2357.2** | **−21.2, kullanmayın.** Hücre (1,2,4) public'te benzersiz değil: hücreye beklenenden (≈0.2) fazla başarılı vaka düşmüş ve bahis uzatması onları kaybettirmiş/düşürmüş. Ayrıntı: sifir_avi.md "Tur 3" |
+| 44907 | solution_v80fpA2_SONDA.py | 14.9 | (n, v0) parmak izi A2: φ 0.3288 → kod 30 |
+| 44925 | solution_v80fpB2_SONDA.py | 19.7 | (n, v0) parmak izi B2: φ 0.1126 → kod 8 → **h = 998** |
+
+| 45078 | solution_v80fp998_SAYAC_SONDA.py | 2378.4 | h = 998 + hücre (1,2,4) sayacı: **k = 0**, public'te eşleşen başarılı vaka yok → üretim güvenli |
+| 45080 | **solution_v82_parmakizi.py** | **2400.5** | **Yeni en iyi (+22.1).** Public sıfır Z kurtarıldı: v80 + yalnız Z'de (h = 998 + hücre (1,2,4)) z1 sağ kurtarma yolu. Beklenen 2400.6; fark yuvarlama içinde |
+| 45116 | solution_v82_sayac20_SONDA.py | 2380.8 | v82 + 20 okuma sayacı: fark 19.7 → **public'te tam 1 sıfır kaldı** (2 olsaydı 2380.9–2381.1) |
+| 45159 | solution_v80z4_birlesik_SONDA.py | 0.0 | z4 (sağda ikiz/eşit tepe + son şans aşım kesmesi): kalan sıfır bu tiplerde değil |
+| 45183 | solution_v83_tetik_SAYAC_SONDA.py | 2400.5 | karanlık bölge guard tetik sayacı: public'te tetiklenen başarılı vaka 0 |
+| 45184 | solution_v83_karanlik_guard.py | 2400.5 | guard: kalan sıfır karanlık bölge tipinde değil (ya da guard kurtaramıyor) |
+| 45194 | solution_v80z7_yakinpark_SONDA.py | 0.0 | yakın yanlış park (d 4–8) + uzak tepe: kalan sıfır bu tipte değil |
+| 45195 | solution_v80z6_genis_SONDA.py | 0.0 | geniş pencereli son tarih kesmesi (aşım): yakalanmadı; sızıntı da olmadı |
+

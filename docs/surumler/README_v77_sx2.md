@@ -1,6 +1,6 @@
 # v77_sx2birlesik_06: güçlü tepe aşım uzmanı (SX2), public 2377.2
 
-**Taban:** `solution_v67_dusukdolgu.py` (2373.4). **Sonuç:** +3.8 (yeni en iyi). Büyük olasılıkla saf verim, vaka çevirmesi yok.
+**Taban:** `solution_v67_dusukdolgu.py` (2373.4). **Sonuç:** +3.8 (yeni en iyi). Saf verim, vaka çevirmesi yok (v79 sayacıyla doğrulandı).
 
 ## Ne yapıyor
 Belirgin tepeyi (log-baskınlık ≥ 0.4) geçtikten sonra, "şimdi dur" kararının mevcut politikaya devam etmekten iyi olduğuna iki ek model karar verirse taramayı durduruyor. Böylece aşım ve onun gidiş-dönüş yolu azalıyor (r'de aşım 22.9 → 21.0). Durma isteği her zamanki gibi `z1gate`'ten geçiyor; uzak tepe ihtimali varsa kurtarma penceresi yine açılıyor.
@@ -45,4 +45,4 @@ SX (v57) ile aynı karşı-olgusal yöntem, ama **v67 politikası altında** ve 
 - Yerel tek tepe kayıplarının (R_hi_thi, P_dark ×2) hepsi taramanın başındaki sahte tümsekte erken durmadan geliyor. Durulan en iyi nokta indeks 32–50 arası.
 - Önerilen koruma: `sgate2`'yi yalnızca `self.best_index >= 100` iken çalıştırmak. 460 tetiklenmede tek tepe kayıplarının hepsini kaldırıyor, kazancın yaklaşık yarısını götürüyor.
   - Taze tohumda doğrulanmadı.
-- Sayaçlı eşi `solution_v79_sx2_sayac20_SONDA.py` henüz gönderilmedi. Gönderilince vaka çevirmesi kesinleşir: v77 − v79 ≈ 19.5 ise çevirme yok.
+- Sayaçlı eşi `solution_v79_sx2_sayac20_SONDA.py` = 2357.7 → v77 − v79 = 19.5 (v67 − v78 ile aynı): **public'te vaka çevirmesi yok, +3.8 saf verim** (yerel Es(r)'nin 0.62'si).

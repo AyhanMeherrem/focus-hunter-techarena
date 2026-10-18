@@ -1,0 +1,139 @@
+# z_analiz.py çıktısı — 45 tohum (9501–9502, 9601–9604, 9801–9839), kütüphaneler rtpshg, aile başına 20 (2026-10-16)
+# Üretim: kod/sifir/z_profil.py TABAN_v80.py SEED zpSEED.json ; özet: kod/sifir/z_analiz.py "zp9*.json"
+
+vaka 66600 tohum 45
+sıfır tipleri Counter({'H1': 6964, 'H3': 1545, 'H2': 177})  oran % 13.0
+
+== Tüm H1 sıfırları: 6964 vaka
+ kütüphane {'r': 1991, 't': 1745, 'g': 1460, 'h': 1198, 'p': 517, 's': 53}
+ çok tepeli aile % 65
+ aileler [('G_s100_r90', 472), ('G_s100_r70', 457), ('T_2nd_higher_far', 429), ('R_2nd_lower_far', 428), ('R_2nd_close_near', 392), ('T_2nd_higher_near', 391), ('T_2nd_lower_far', 373), ('R_2nd_close_far', 368)]
+ durma nedeni [('baskin_cikis', 2718), ('hook:SX2', 979), ('hook:PK', 856), ('hook:L2_erken', 540), ('hook:SX', 523), ('ufuk_dusus', 399), ('hook:LSX', 241), ('tekil_60s', 200), ('hook:ES', 198), ('zarf184', 160)]
+ pz (Z1 olasılığı) p10/50/90 0.0547/0.221/0.426  pz<0.1 % 21
+ Z1 penceresi tarama sırasında açıldı mı (z1n>0) % 4
+ wv (tepe genişliği σ) p10/50/90 10.5/22/57.6
+ h/σ p10/50/90 18.9/52.7/172
+ n 468/719/948  hedef t 190/437/736  t/n 0.284/0.671/0.911
+ durma anı en iyi (b) 25/199/520  en sağ okuma 70/248/566
+ hedef − en sağ okuma 47/117/347  hedef − b 71/160/398
+ v80 parkı 27/202/523  |park − hedef| 71/159/395
+ a[t]/bv (gerçek tepe / durma anı en iyi) 1.04/1.25/2.83
+ (a[t]−bv)/(bv−taban) 0.0697/0.394/3.83
+ z1 kurtarma: puan 1.41e+03/1.76e+03/2.04e+03  Q 104/146/181  D 574/823/1.14e+03  R 4/4/4  O 58/180/186  d 0/0/0
+   ort. maliyet: Q 144  D 845  30R 119  O 148  200d 3
+ rb {4: 3859, 2: 917, 0: 443, 3: 638, None: 335, 1: 772}
+
+== H1, z1 kurtarıyor: 6629 vaka
+ kütüphane {'r': 1932, 't': 1665, 'g': 1448, 'h': 1090, 'p': 452, 's': 42}
+ çok tepeli aile % 67
+ aileler [('G_s100_r90', 467), ('G_s100_r70', 454), ('R_2nd_lower_far', 422), ('T_2nd_higher_far', 421), ('T_2nd_higher_near', 384), ('R_2nd_close_near', 379), ('T_2nd_lower_far', 366), ('R_2nd_close_far', 352)]
+ durma nedeni [('baskin_cikis', 2623), ('hook:SX2', 953), ('hook:PK', 840), ('hook:SX', 499), ('hook:L2_erken', 497), ('ufuk_dusus', 350), ('hook:LSX', 233), ('hook:ES', 193), ('tekil_60s', 192), ('zarf184', 119)]
+ pz (Z1 olasılığı) p10/50/90 0.0551/0.22/0.423  pz<0.1 % 21
+ Z1 penceresi tarama sırasında açıldı mı (z1n>0) % 4
+ wv (tepe genişliği σ) p10/50/90 10.6/21.7/54.7
+ h/σ p10/50/90 19.9/54.4/173
+ n 467/714/947  hedef t 188/431/727  t/n 0.282/0.665/0.908
+ durma anı en iyi (b) 28/204/524  en sağ okuma 70/248/569
+ hedef − en sağ okuma 46/114/339  hedef − b 71/156/383
+ v80 parkı 28/204/524  |park − hedef| 71/156/384
+ a[t]/bv (gerçek tepe / durma anı en iyi) 1.05/1.25/2.6
+ (a[t]−bv)/(bv−taban) 0.0722/0.389/3.33
+ z1 kurtarma: puan 1.41e+03/1.76e+03/2.04e+03  Q 104/146/181  D 574/823/1.14e+03  R 4/4/4  O 58/180/186  d 0/0/0
+   ort. maliyet: Q 144  D 845  30R 119  O 148  200d 3
+ rb {4: 3859, 2: 917, 0: 443, 3: 638, 1: 772}
+
+== T1: H1, z1 kurtarıyor, puan 1620–1955: 3148 vaka
+ kütüphane {'r': 944, 't': 864, 'g': 641, 'h': 521, 'p': 171, 's': 7}
+ çok tepeli aile % 71
+ aileler [('T_2nd_higher_far', 263), ('G_s100_r90', 236), ('R_2nd_lower_far', 230), ('G_s100_r70', 211), ('T_2nd_lower_far', 202), ('R_2nd_close_far', 201), ('R_2nd_close_near', 192), ('T_2nd_higher_near', 189)]
+ durma nedeni [('baskin_cikis', 1363), ('hook:SX2', 477), ('hook:PK', 338), ('hook:L2_erken', 281), ('hook:SX', 247), ('hook:LSX', 124), ('tekil_60s', 106), ('hook:ES', 94), ('ufuk_dusus', 74), ('erken_tepe', 24)]
+ pz (Z1 olasılığı) p10/50/90 0.0556/0.222/0.417  pz<0.1 % 21
+ Z1 penceresi tarama sırasında açıldı mı (z1n>0) % 3
+ wv (tepe genişliği σ) p10/50/90 11.2/21.9/45.7
+ h/σ p10/50/90 22.8/59.7/180
+ n 485/670/905  hedef t 240/389/635  t/n 0.356/0.594/0.905
+ durma anı en iyi (b) 40/195/451  en sağ okuma 86/230/478
+ hedef − en sağ okuma 48/116/312  hedef − b 75/153/345
+ v80 parkı 40/195/451  |park − hedef| 76/153/345
+ a[t]/bv (gerçek tepe / durma anı en iyi) 1.05/1.24/1.98
+ (a[t]−bv)/(bv−taban) 0.0683/0.366/2.15
+ z1 kurtarma: puan 1.66e+03/1.79e+03/1.92e+03  Q 111/142/176  D 666/799/923  R 4/4/4  O 65/180/186  d 0/0/0
+   ort. maliyet: Q 143  D 798  30R 119  O 151  200d 1
+ rb {4: 1786, 2: 494, 3: 383, 1: 332, 0: 153}
+
+Hücre (1,2,4): 218 vaka; başarılı 193 sıfır 25 z1-kurtarılabilir 22  → hücre payı % 0.33
+
+== T2: hücre (1,2,4), z1 kurtarıyor, rb 4: 18 vaka
+ kütüphane {'h': 16, 'p': 1, 'r': 1}
+ çok tepeli aile % 0
+ aileler [('H_far220', 8), ('H_broad80', 5), ('H_broad40', 2), ('P_drop', 1), ('H_far160', 1), ('R_narrow', 1)]
+ durma nedeni [('baskin_cikis', 8), ('hook:SX', 3), ('hook:L2_erken', 2), ('hook:SX2', 2), ('tekil_60s', 1), ('hook:ES', 1), ('ufuk_dusus', 1)]
+ pz (Z1 olasılığı) p10/50/90 0.0644/0.0807/0.0921  pz<0.1 % 100
+ Z1 penceresi tarama sırasında açıldı mı (z1n>0) % 22
+ wv (tepe genişliği σ) p10/50/90 32.7/52.6/89
+ h/σ p10/50/90 20.9/51.7/200
+ n 483/507/537  hedef t 257/419/483  t/n 0.498/0.838/0.931
+ durma anı en iyi (b) 37/220/285  en sağ okuma 100/321/391
+ hedef − en sağ okuma 56/100/177  hedef − b 139/210/223
+ v80 parkı 35/221/286  |park − hedef| 138/211/222
+ a[t]/bv (gerçek tepe / durma anı en iyi) 1.09/1.41/3.37
+ (a[t]−bv)/(bv−taban) 0.126/0.793/2.85
+ z1 kurtarma: puan 1.69e+03/1.81e+03/2.03e+03  Q 132/162/178  D 651/824/888  R 4/4/4  O 35/84/186  d 0/0/0
+   ort. maliyet: Q 155  D 793  30R 120  O 96  200d 0
+ rb {4: 18}
+
+== T3: T2 + puan 1620–1955: 15 vaka
+ kütüphane {'h': 14, 'r': 1}
+ çok tepeli aile % 0
+ aileler [('H_far220', 8), ('H_broad80', 5), ('R_narrow', 1), ('H_broad40', 1)]
+ durma nedeni [('baskin_cikis', 7), ('hook:SX', 3), ('hook:SX2', 2), ('tekil_60s', 1), ('hook:L2_erken', 1), ('ufuk_dusus', 1)]
+ pz (Z1 olasılığı) p10/50/90 0.0644/0.0782/0.0893  pz<0.1 % 100
+ Z1 penceresi tarama sırasında açıldı mı (z1n>0) % 27
+ wv (tepe genişliği σ) p10/50/90 40.6/52.9/89
+ h/σ p10/50/90 25.8/66/200
+ n 483/519/537  hedef t 257/413/472  t/n 0.498/0.826/0.908
+ durma anı en iyi (b) 82/212/267  en sağ okuma 134/321/391
+ hedef − en sağ okuma 56/97/169  hedef − b 166/210/222
+ v80 parkı 79/217/269  |park − hedef| 165/211/221
+ a[t]/bv (gerçek tepe / durma anı en iyi) 1.13/1.41/1.93
+ (a[t]−bv)/(bv−taban) 0.154/0.793/1.88
+ z1 kurtarma: puan 1.69e+03/1.8e+03/1.9e+03  Q 137/162/170  D 718/835/888  R 4/4/4  O 47/85/186  d 0/0/0
+   ort. maliyet: Q 156  D 821  30R 120  O 107  200d 0
+ rb {4: 15}
+
+T2 vakaları:
+  h H_far220               n506 t252 b37 sağ75 park35 dur=tekil_60s pz0.072 wv55 a[t]/bv 1.31 z1 [1815, 161, 718, 4, 186, 0]
+  p P_drop                 n485 t419 b248 sağ294 park248 dur=hook:ES pz0.092 wv53 a[t]/bv 3.37 z1 [2030, 136, 649, 4, 65, 0]
+  h H_far220               n533 t299 b82 sağ148 park79 dur=baskin_cikis pz0.086 wv41 a[t]/bv 1.28 z1 [1689, 169, 837, 4, 185, 0]
+  h H_far220               n503 t429 b220 sağ362 park217 dur=hook:L2_erken pz0.089 wv43 a[t]/bv 1.13 z1 [1797, 139, 871, 4, 73, 0]
+  h H_far220               n520 t472 b249 sağ375 park251 dur=hook:SX2 pz0.065 wv92 a[t]/bv 1.93 z1 [1806, 167, 860, 4, 47, 0]
+  h H_far220               n475 t417 b195 sağ345 park195 dur=hook:SX pz0.077 wv42 a[t]/bv 1.63 z1 [1867, 121, 835, 4, 57, 0]
+  h H_far160               n489 t424 b285 sağ331 park286 dur=baskin_cikis pz0.090 wv52 a[t]/bv 1.37 z1 [2026, 132, 658, 4, 64, 0]
+  r R_narrow               n544 t257 b88 sağ134 park88 dur=baskin_cikis pz0.072 wv32 a[t]/bv 4.68 z1 [1807, 150, 737, 4, 186, 0]
+  h H_far220               n537 t394 b180 sağ226 park178 dur=baskin_cikis pz0.084 wv49 a[t]/bv 1.87 z1 [1730, 184, 824, 4, 142, 0]
+  h H_far220               n493 t413 b199 sağ349 park205 dur=hook:SX pz0.063 wv42 a[t]/bv 1.34 z1 [1797, 137, 867, 4, 79, 0]
+  h H_far220               n486 t338 b128 sağ238 park127 dur=baskin_cikis pz0.066 wv41 a[t]/bv 1.22 z1 [1704, 141, 888, 4, 147, 0]
+  h H_broad40              n529 t449 b235 sağ280 park235 dur=baskin_cikis pz0.081 wv53 a[t]/bv 1.59 z1 [1897, 163, 741, 4, 79, 0]
+  h H_broad80              n524 t433 b231 sağ391 park231 dur=baskin_cikis pz0.093 wv59 a[t]/bv 1.09 z1 [1666, 149, 975, 4, 90, 0]
+  h H_broad80              n507 t421 b212 sağ266 park221 dur=hook:SX2 pz0.078 wv79 a[t]/bv 1.41 z1 [1943, 169, 683, 4, 85, 0]
+  h H_broad40              n486 t485 b24 sağ100 park21 dur=hook:L2_erken pz0.090 wv33 a[t]/bv 1.07 z1 [2051, 178, 651, 4, 0, 0]
+  h H_broad80              n483 t398 b232 sağ342 park233 dur=hook:SX pz0.064 wv73 a[t]/bv 1.25 z1 [1750, 162, 884, 4, 84, 0]
+  h H_broad80              n520 t387 b267 sağ321 park269 dur=baskin_cikis pz0.088 wv59 a[t]/bv 1.49 z1 [1773, 170, 805, 4, 132, 0]
+  h H_broad80              n519 t483 b309 sağ422 park308 dur=ufuk_dusus pz0.079 wv89 a[t]/bv 1.58 z1 [1890, 164, 791, 4, 35, 0]
+
+== Hücredeki başarılılar: 193 vaka
+ kütüphane {'r': 96, 'p': 27, 't': 24, 'h': 23, 'g': 16, 's': 7}
+ çok tepeli aile % 14
+ aileler [('T_wide', 12), ('D_lo_late', 8), ('R_hi_tlo', 8), ('R_lo_tlo', 8), ('R_lo_late', 7), ('R_vlo_late', 7), ('H_far120', 7), ('R_mid_thi', 6)]
+ durma nedeni [('hook:SX', 46), ('baskin_cikis', 40), ('hook:SX2', 37), ('hook:LSX', 32), ('hook:PK', 15), ('hook:ES', 10), ('tekil_60s', 4), ('hook:L2_erken', 4), ('ufuk_dusus', 3), ('butce', 1)]
+ pz (Z1 olasılığı) p10/50/90 0.0655/0.0775/0.092  pz<0.1 % 100
+ Z1 penceresi tarama sırasında açıldı mı (z1n>0) % 5
+ wv (tepe genişliği σ) p10/50/90 30.5/35.1/66.5
+ h/σ p10/50/90 42.2/178/200
+ n 480/510/538  hedef t 41/320/460  t/n 0.0815/0.639/0.907
+ durma anı en iyi (b) 40/318/459  en sağ okuma 148/353/470
+ hedef − en sağ okuma -133/-17/-5  hedef − b -2/0/2
+ v80 parkı 41/320/460  |park − hedef| 0/0/0
+ a[t]/bv (gerçek tepe / durma anı en iyi) 1/1/1.01
+ (a[t]−bv)/(bv−taban) 0/0.00138/0.013
+ rb {None: 193}

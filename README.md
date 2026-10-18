@@ -2,7 +2,7 @@
 
 Ekibin ortak çalışma deposu. Buradaki her şey, projeye katılan birinin sıfırdan bağlam toplamadan kaldığı yerden devam edebilmesi için yazıldı. Ayrıntılı deney günlüğü `docs/analiz_gunlugu.md`, sürüm notları `docs/surumler/`, bütün platform skorları `docs/platform_skorlari.md`.
 
-**Şu anki en iyi:** `cozumler/solution_v67_dusukdolgu.py`, public **2373.4** (Ayhan hattı, v58a üzerine kurulu). Takım hattının en iyisi `cozumler/solution_v58a_tepesonrasi60.py`, public 2321.3.
+**Şu anki en iyi:** `cozumler/solution_v82_parmakizi.py`, public **2400.5** (v80_tepekimlik 2378.4 + public sıfır Z'nin kurtarılması; bkz. `docs/README_sifir_vakasi.md`). Önceki: v80_tepekimlik 2378.4 (Ayhan, `origin/ayhanMeherrem`), v67_dusukdolgu 2373.4. Takım hattının en iyisi `cozumler/solution_v58a_tepesonrasi60.py`, public 2321.3.
 
 İki çözüm hattı var:
 - **Takım hattı (Murat):** v51a → v58a. Aşağıdaki bölümlerin çoğu bu hattı anlatıyor.

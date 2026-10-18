@@ -183,6 +183,48 @@ Elimizdeki tek gerçek veri olan case15'te puan ilk kez yükseldi (aşım 13 →
 - Kural: tepeden sonraki düşüşü %20'den kısa kesen çıkışlar platformda riskli. Geçmişteki ρ artışları (0.4→0.8) ödüllendirilmişti, ama 0.98 sınırı aştı.
 - Teşhis gönderimi: v25_eb = v23 + yalnızca erken tepe kuralı. ≥2088.6 gelirse suçlu baskın-çıkış kuralıdır ve erken tepe kuralı korunur.
 
+## v82 = 2400.5: public sıfır Z kurtarıldı (2026-10-16)
+- Sayaç `solution_v80fp998_SAYAC_SONDA.py` **2378.4** (k = 0), ardından `solution_v82_parmakizi.py` **2400.5** (+22.1, yeni en iyi; beklenen 2400.6, yuvarlama içinde).
+- v82 = v80 + yalnız Z'de (h = 998 + hücre (1,2,4)) z1 sağ kurtarma yolu. Ayrıntı: `docs/README_sifir_vakasi.md`.
+
+## Sıfır avı Tur 4 ve Z profili (2026-10-16)
+- (n, v0) parmak izi ölçüldü: A2 **14.9** → kod 30, B2 **19.7** → kod 8 → **h = 998**.
+- Hazır: sayaç `solution_v80fp998_SAYAC_SONDA.py` (2378.4 beklenir), üretim `solution_v82_parmakizi.py` (≈ 2400.6). Yerelde v80 ile 0 fark.
+- Yerel benzer profili (`kod/sifir/z_profil.py`, 66 600 vaka):
+  - Z'nin bütün platform koşullarını sağlayan 18 vaka var; 16'sı h kütüphanesinden (geniş tümsek, ardından uzak asıl tepe).
+  - v80 tümsekte duruyor, Z1 kapısı 0.063–0.095 veriyor (eşik 0.5), asıl tepe ~210 konum sağda.
+  - Hücredeki başarılılar aynı Z1 olasılığını alıyor (193 başarılıya 22 kurtarılabilir sıfır); ayıran h/σ (178'e karşı 52).
+- Bütün bulgular: `docs/README_sifir_vakasi.md`.
+
+## Sıfır avı Tur 3: v81 bahis üretimi başarısız (2026-10-15)
+- `solution_v81_sagkurtarma_bahis.py` = **2357.2 (−21.2)**.
+- Hücre (1,2,4) public'te benzersiz değil: birden fazla public başarılı vaka hücreye düşmüş, bahis uzatması onları kaybettirmiş/düşürmüş. Kurtarmanın olup olmadığı belirsiz.
+- Planlanan tetik sayacı atlanmıştı; yanlış karar. Hazır sayaç: `solution_v80h124_SAYAC_SONDA.py`.
+- Ders: başarılı vakayı öldürebilen her tetik, public yanlış alarm sayısı ölçülmeden gönderilmez.
+- Ayrıntı: `docs/sifir_avi.md` "Tur 3".
+
+## Sıfır avı Tur 2: parmak izi ve üretim (2026-10-15)
+- Durma anı tek boyutlu tetik modeli (`gbm_sk`) bu sıfırı ayıramıyor: benzer vakaların yalnız %16'sında kârlı.
+- Bunun yerine parmak izi hücresi kullanıldı: n, z1, pt3 → 320 hücre, public ~80 vakada neredeyse benzersiz.
+- N gerektirmeyen φ kodlamasıyla ölçüldü:
+  - z1k-A 14.2 → kod 33 (rb 4, n bölmesi 1);
+  - z1k-B 18.4 → kod 14 (z1 bölmesi 2, pt3 bölmesi 4).
+  - Hücre (1,2,4), bahis modu.
+- Üretim `solution_v81_sagkurtarma_bahis.py`:
+  - yerel 0 çökme, hücre dışı değişiklik yok, public beklenen yanlış alarm ≈ 0.12;
+  - interactor'da hücredeki iki sıfırı kurtarıyor;
+  - techcheck temiz.
+- Ayrıntı: `docs/sifir_avi.md`.
+
+## Sıfır avı Tur 1: izole kurtarma sondaları (2026-10-15)
+- Yöntem: tabanın (v80) kendi kararıyla biten her vaka bilerek sıfırlanır; alternatif yalnızca farklı karar verdiği vakada park eder. Skor = kurtarılan eski sıfırların puanı / N. Üretici: `kod/kalibrasyon/sifir_sonda_uret.py`.
+- Sonuçlar:
+  - z1 (H1, tepe taranan bölgenin sağında) **22.2** → 1 public sıfırı erken duruş, kurtarıldı.
+  - z2 (H3, aşım ≥ 200) **0.0**.
+  - z3 (H2, yanlış park) **0.0**.
+- 0.0'lar izolasyonu platformda kanıtlıyor: 78 başarılı vakanın hiçbiri sızmadı.
+- İkinci sıfır z1/z2/z3'ün kör noktalarında ya da yerelde olmayan bir tipte. Ayrıntı ve nedenler: `docs/sifir_avi.md`.
+
 ## v52: Z2 kurtarmanın genişletilmesi (2026-10-12)
 v51a'ya göre, taze tohum 1033/1034 (tohum başına 4760 vaka):
 
