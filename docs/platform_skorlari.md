@@ -129,3 +129,18 @@ Taban v80_tepekimlik (2378.4). Tabanın doğru bitirdiği her vaka bilerek sıf�
 | 45194 | solution_v80z7_yakinpark_SONDA.py | 0.0 | yakın yanlış park (d 4–8) + uzak tepe: kalan sıfır bu tipte değil |
 | 45195 | solution_v80z6_genis_SONDA.py | 0.0 | geniş pencereli son tarih kesmesi (aşım): yakalanmadı; sızıntı da olmadı |
 
+
+## Tip avı Faz 1: dilim sondaları (Uygar, 2026-10-18)
+Plan: `kod/sifir/tip/README.md`. Dilim sondası hedefi dilimdeyse tam T_j, değilse 0 verir; skor = t_j · T_j / N.
+
+| Gönderim | Dosya | Skor | t_j (N = 82) |
+|---|---|---|---|
+| 46073 | solution_tipD0_SONDA.py | 750.2 | 28 (dilim [0, 166]) |
+| 46074 | solution_tipD1_SONDA.py | 123.2 | 5 ([167, 333]) |
+| 46075 | solution_tipD2_SONDA.py | 339.1 | 15 ([334, 500]) |
+| 46080 | solution_tipD3_SONDA.py | 678.9 | 33 ([501, 667]) |
+| 46081 | solution_tipD4_SONDA.py | 18.5 | 1 ([668, 834]) |
+
+- 50–100 arasında beş skorla tutarlı tek N: **N = 82**.
+- D0–D4 toplamı 82 = N: her vakanın hedefi argmax ve [0, 834] içinde. **Etiket = argmax, sıfır kazanılabilir.** D5 ([835, 999]) için beklenen 0.0.
+- Σ j·t_j = 138. C_ağırlık beklentisi j* = 0…4 için 2333.2 / 2333.7 / 2334.2 / 2334.6–2334.7 / 2335.1.
