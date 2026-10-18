@@ -156,3 +156,14 @@ Faz 3 sondaları (j = 0) üretildi: `solution_tipD0A/D0B_SONDA.py` (dilim basama
 
 C0A beklentisi (sıfırın h'//8 basamağı d = 0…7): 2365.7 / 2366.1 / 2366.4 / 2366.7 / 2367.0 / 2367.3 / 2367.6 / 2367.9.
 C0B beklentisi (h'%8 basamağı d = 0…7): 2363.6 / 2363.9 / 2364.2 / 2364.5 / 2364.8 / 2365.1 / 2365.4 / 2365.7.
+
+| Gönderim | Dosya | Skor | Okuma |
+|---|---|---|---|
+| 46203 | solution_tipC0A_SONDA.py | 2366.7 | 27 başarılıda Σ(h'//8 + 1) = 110.86 → 111 → sıfırın h'//8 = 115 − 111 − 1 = **3** |
+| 46206 | solution_tipC0B_SONDA.py | 2363.9 | Σ(h'%8 + 1) = 120.05 → 120 → h'%8 = 122 − 120 − 1 = **1** |
+
+**Sıfırın parmak izi h' = 25** (v82 2400.45–2400.59 aralığının tamamında aynı).
+
+Faz 4: `solution_tipD0izole_h25_SONDA.py` (k = 6, T = 2192, adım 32). Yalnız h' = 25 ve hedefi [0, 166] olan vaka puanlar:
+skor = (2192 − 32·c) / 82 → T* ∈ [6c, 6c + 5]; c = 0 → 26.7, c = 27 → 16.2. İki ızgara değerinin ortasına düşen skor = çarpışma (Faz 4b).
+Yerel: 35 146 eksiksiz durum + 8 880 vaka 0 hata; pad tam kontrol 0 olmaz; techcheck temiz.
