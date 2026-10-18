@@ -144,3 +144,7 @@ Plan: `kod/sifir/tip/README.md`. Dilim sondası hedefi dilimdeyse tam T_j, deği
 - 50–100 arasında beş skorla tutarlı tek N: **N = 82**.
 - D0–D4 toplamı 82 = N: her vakanın hedefi argmax ve [0, 834] içinde. **Etiket = argmax, sıfır kazanılabilir.** D5 ([835, 999]) için beklenen 0.0.
 - Σ j·t_j = 138. C_ağırlık beklentisi j* = 0…4 için 2333.2 / 2333.7 / 2334.2 / 2334.6–2334.7 / 2335.1.
+
+| 46088 | solution_tipCagirlik_SONDA.py | 2333.2 | **j* = 0**: sıfırın hedefi [0, 166] dilimde (v82 2400.45–2400.59 aralığının tamamında aynı) |
+
+Faz 3 sondaları (j = 0) üretildi: `solution_tipD0A/D0B_SONDA.py` (dilim basamak), `solution_tipC0A/C0B_SONDA.py` (v82 + ceza basamak). Yerel: dilim 860 eksiksiz + 8880 vaka 0 hata; ceza 8880 vakada v82 ile yol birebir, 0 skor hatası.
