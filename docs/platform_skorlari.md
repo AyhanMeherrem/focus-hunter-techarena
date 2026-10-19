@@ -177,3 +177,8 @@ Yerel: 35 146 eksiksiz durum + 8 880 vaka 0 hata; pad tam kontrol 0 olmaz; techc
   Yalnız 2 başarılı cezalanır; sıfırın kodu = 50 − Σc_başarılı. Çözüm: `tip_coz.py faz4k 82 CA CB 50 2`.
   Beklenen: CA ∈ [2398.1, 2399.9], CB ∈ [2396.2, 2399.9].
   Yerel: 8 880 vakada v82 ile yol birebir, 0 hata; h' = 25'e zorlanmış 4 868 testte 0 hata, park kodu = hedef kodu 4868/4868.
+
+**Tip tahmini (yerel, `kod/sifir/tip/kor_profil.py` + `kor_analiz.py`):** 8 880 vakada v82 sıfırı ve hedefi ≤ 166 olan 190 vaka; 174'ünü elenen 6 sondadan biri kurtarıyor.
+Public sıfırla aynı koşulu sağlayan kör küme 16 vaka: **15 H3 aşım, 1 H2, 0 H1.** İki alt desen:
+(a) dar tepe (yarı-yükseklik genişliği 2–5): kaba adım tepenin üstünü hiç okumuyor (okunan en iyi = hedefin %30–60'ı), sonraki geniş tümsek daha yüksek okunuyor, v82 oraya park ediyor;
+(b) düşük kontrastlı erken tepe (okunan %70–96): v82 "asıl tepe ileride" deyip dizinin sonuna kadar gidiyor, bütçe (Q 199) bitiyor, kötü bir yere park ediyor.
