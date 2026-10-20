@@ -3,17 +3,17 @@
 
 Bilinen (platform): sıfırın h' = 25, hedefi W = [84, 89]; aynı h''de dilim 0'da 2 başarılı (84-95, 126-137).
 Sonda v84'ün tetiğini kullanır, sıfır dışındaki her vakayı sıfırlar ve sıfırın puanına bir kod gömer:
-  platform skoru x -> F = 82 x -> y = round(F / 16) -> kod = y % 100   (kod 0 / skor 0: hiçbir sınıf ateşlemedi)
+  platform skoru x -> F = 82 x -> y = round(F / 16) -> kod = y % 36   (skor 0: hiçbir sınıf ateşlemedi ya da kod sığmadı)
 
 Kod tablosu:
   1, 2  H1 (v82 W'ye hiç varmadı, R0 < 89); 1: W'de yarı yükseklik üstü <= 2 konum (dar), 2: >= 3 (geniş)
   3     çökme (v82 istisna attı)
-  4-99  4 + ((((s * 2 + yakin) * 4 + kontrast) * 2 + gen) * 3 + yer
+  4-35  4 + ((s * 2 + yakin) * 4 + kontrast) * 2 + gen
         s        0 = H3 (v82 w* + 200'e okumak üzereydi), 1 = H2 (v82 bitti, park w*'dan > 3 uzak)
         yakin    v82 hedefin ±3'ünü kendisi okudu mu (0/1)
-        kontrast v82'nin hedef ±30 içinde okuduğu en iyi değer / hedef değeri (tabandan): <0.5, <0.8, <0.95, >=0.95
+        kontrast v82'nin hedef ±30 içinde okuduğu en iyi değer / hedef değeri (taban = okumaların medyanı): <0.5, <0.8, <0.95, >=0.95
         gen      W'de yarı yükseklik üstü konum sayısı: 0 = 1-2 (dar), 1 = 3-6 (geniş)
-        yer      v82'nin o anki en iyi okuması: 0 = hedef ±30 içinde, 1 = daha solda (başlangıç), 2 = daha sağda
+Ek maliyet E = S - F < 16 * 36 + 64 = 640 (okuma/dönüş bütçesine sığar); sığmazsa vaka sıfırlanır (bilgi sızmaz).
 
   python3 kod/sifir/tip/tani2_uret.py -o cozumler/solution_tipTani2_h25_SONDA.py
   python3 kod/sifir/tip/tani2_uret.py coz 82 SKOR
@@ -28,7 +28,6 @@ sys.path.insert(0, BURA)
 import tip_uret  # noqa: E402
 
 KONTRAST = ("< %50", "%50–80", "%80–95", ">= %95")
-YER = ("hedef ±30 içinde", "hedefin solunda (başa yakın)", "hedefin sağında (ileride)")
 
 TANI2_GOVDE = '''
 
@@ -138,7 +137,8 @@ def _t2_kod(s, sinif):
     w, wv = s._ur_en()
     vals = dict(s.samples)
     vals.update(s._ur_val)
-    fl = min(vals.values())
+    vs = sorted(vals.values())
+    fl = vs[len(vs) // 2]                   # taban = okumaların medyanı
     h = max(wv - fl, 1)
     if sinif == "H1":
         gen = sum(1 for x in s._ur_W if s._ur_val[x] >= fl + 0.5 * h)
@@ -150,10 +150,8 @@ def _t2_kod(s, sinif):
     r = (max(yakinlar) - fl) / h if yakinlar else 0.0
     kontrast = 0 if r < 0.5 else 1 if r < 0.8 else 2 if r < 0.95 else 3
     gen = int(sum(1 for x in s._ur_W if s._ur_val[x] >= fl + 0.5 * h) >= 3)
-    b = s.best_index
-    yer = 0 if abs(b - w) <= 30 else (1 if b < w else 2)
     sc = 0 if sinif == "H3" else 1
-    return 4 + ((((sc * 2 + yakin) * 4 + kontrast) * 2 + gen) * 3 + yer)
+    return 4 + ((sc * 2 + yakin) * 4 + kontrast) * 2 + gen
 
 
 def find_peak(array_length):
@@ -215,15 +213,15 @@ def _t2(n, yol):
             return 0
         RunMotor(w)
     S = _t2_puan(yol, w)
-    qq = (S - 64 - 16 * kod) // 1600
+    qq = (S - 64 - 16 * kod) // (16 * 36)
     _T2_SON[0] = (sinif, kod, S)
-    if qq < 0:
-        return 0
-    F = 16 * (kod + 100 * qq)
     pos, yon, R, Q, rm = _t2_durum(yol)
-    plan = _tip_sapma_t(S - F, pos, yon, R, Q, rm, n, w)
+    plan = None if qq < 0 else _tip_sapma_t(S - 16 * (kod + 36 * qq), pos, yon, R, Q, rm, n, w)
     if plan is None:
+        if Q + 9 <= 199:
+            _t2_sifirla(n, w)
         return 0
+    F = 16 * (kod + 36 * qq)
     for x in plan:
         RunMotor(x)
     _T2_SON[0] = (sinif, kod, S, F)
@@ -248,7 +246,7 @@ def coz(N, x):
     ys = [y for y in range(int(lo // 16), int(hi // 16) + 2) if lo - 1e-6 <= 16 * y < hi + 1e-6]
     out = []
     for y in ys:
-        kod = y % 100
+        kod = y % 36
         out.append((kod, anlam(kod)))
     return out
 
@@ -261,14 +259,12 @@ def anlam(kod):
     if kod == 3:
         return "çökme"
     c = kod - 4
-    yer = c % 3; c //= 3
     gen = c % 2; c //= 2
     kontrast = c % 4; c //= 4
     yakin = c % 2; c //= 2
     s = c
     return (f"{'H3 aşım' if s == 0 else 'H2 yanlış park'} | hedef ±3 v82 tarafından okundu: {'evet' if yakin else 'hayır'} | "
-            f"hedef çevresinde görülen en iyi / hedef: {KONTRAST[kontrast]} | tepe genişliği: {'geniş (>= 3)' if gen else 'dar (<= 2)'} | "
-            f"v82'nin en iyi okuması: {YER[yer]}")
+            f"hedef çevresinde görülen en iyi / hedef: {KONTRAST[kontrast]} | tepe genişliği: {'geniş (>= 3)' if gen else 'dar (<= 2)'}")
 
 
 def main():

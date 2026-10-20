@@ -50,4 +50,4 @@ python3 kod/sifir/tip/tip_mc.py dene /tmp/havuz.pkl 90 2000
 |---|---|
 | `kor_profil.py`, `kor_analiz.py` | Yerel kör küme: v82 sıfırı + hedef ≤ 166 + elenen 6 sondanın hiçbiri kurtarmıyor |
 | `ur_uret.py`, `ur_dogrula.py` | v84 üretimi (h' = 25, W = [84, 89]) ve yerel doğrulaması |
-| `tani2_uret.py`, `tani2_dogrula.py` | Tanı 2 (tip + alt desen tek gönderimde). **Yarım:** H3'te 32/136 vakada skor ≠ gömülen F; çözülmeden göndermeyin |
+| `tani2_uret.py`, `tani2_dogrula.py` | Tanı 2 (tip + alt desen tek gönderimde): `cozumler/solution_tipTani2_h25_SONDA.py`; okuma `tani2_uret.py coz 82 SKOR` |

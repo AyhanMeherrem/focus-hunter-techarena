@@ -70,11 +70,14 @@ def main():
     for fam, n, t, tip, s2, son in Cs:
         say[tip] += 1
         if son is None:
-            say[tip + " ateşlemedi"] += 1
+            say[tip + (" ateşlemedi" if s2 == 0 else " ATEŞLEMEDİ, SIZINTI")] += 1
             continue
         sinif, kod, S = son[0], son[1], son[2]
-        if len(son) < 4 or s2 != son[3]:
-            say[tip + " pad başarısız"] += 1
+        if len(son) < 4:
+            say[tip + (" kod sığmadı (sıfırlandı)" if s2 == 0 else " KOD SIĞMADI, SIZINTI")] += 1
+            continue
+        if s2 != son[3]:
+            say[tip + " SKOR != F"] += 1
             continue
         coz = [k for k, _ in tani2_uret.coz(82, round(s2 / 82, 1))]
         if kod in coz and len(coz) == 1:

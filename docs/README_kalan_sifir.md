@@ -129,7 +129,7 @@ Kardeşler hakkında: rastgele bir hash'te 27 başarılıdan ≥ 2'sinin aynı h
 | **(b) Silik erken tepe** | 4 | Okunan değer hedefin %70–96'sı; dizinin başındaki değerlere ve gürültüye yakın. İleride ≈ %90 yükseklikte ikinci tümsek var. Tarama dizinin sonuna gidiyor, bütçe biter (Q = 199) |
 | **(c) Doğru park, aşırı aşım** | 1 | v82 doğru tepeye park ediyor ama 200'den fazla ileri gittiği için 0 |
 
-Hangi alt desen olduğu **ölçülmedi**. Bunu ölçmek için Tanı 2 sondası yazıldı (bölüm 8), ama henüz gönderilmeye hazır değil.
+Hangi alt desen olduğu **ölçülmedi**. Bunu ölçmek için Tanı 2 sondası hazır (bölüm 8.2, 1 gönderim).
 
 ---
 
@@ -196,23 +196,25 @@ v82'de aşıma karşı üç koruma var. Üçü de **"şimdiye kadar okunan en iy
 - **Kapıyı daraltma seçeneği:** sıfırın h2' basamağı 2 sondayla ölçülebilir (D0C + C0C). Kapı 8 kat daralır, private riski ≈ −0.09 olur.
 - **Gelişmiş modele taşınmamalı.** Genellenebilir bir şey öğretmiyor. Taşınacaksa yalnız public için ve modelin okuma bütçesinden h' = 25 vakalarında 7 düşülerek.
 
-### 8.2 Tanı 2 (`kod/sifir/tip/tani2_uret.py`, `tani2_dogrula.py`): yarım
-**Amaç:** sıfırın tipini ve alt desenini tek gönderimde ölçmek.
+### 8.2 Tanı 2 (`cozumler/solution_tipTani2_h25_SONDA.py`, üretici `kod/sifir/tip/tani2_uret.py`): gönderilmeye hazır
+**Amaç:** sıfırın tipini ve alt desenini tek gönderimde **ölçmek** (bölüm 5'teki tahmin yerine).
 
 **Nasıl:**
-- Sıfır dışındaki her vakayı sıfırlar; kardeşler de buna dahil.
+- Sıfır dışındaki her vakayı sıfırlar; iki kardeş vaka da buna dahil.
 - Sıfırın puanına 16'lık adımlarla bir kod gömer. Kod şunları taşır:
-  - sınıf (H3 / H2 / H1);
-  - v82 hedefin ±3'ünü okudu mu;
-  - görülen kontrast (4 kova);
-  - tepe genişliği (dar / geniş);
-  - v82'nin en iyi okumasının yeri.
+  - sınıf: **H3** (v82 hedefin 200 ötesine okumak üzereydi), **H2** (bitti, park hedeften > 3 uzak) ya da **H1** (v82 84–89'a hiç varmadı);
+  - v82 hedefin ±3'ünü kendisi okudu mu (okumadıysa dar tepe ya da adımlar arası kaçırma);
+  - görülen kontrast: v82'nin hedef ±30 içinde okuduğu en iyi değer / hedef (taban = okumaların medyanı): < %50, %50–80, %80–95, ≥ %95;
+  - tepe genişliği: 84–89'da yarı yüksekliğin üstündeki konum sayısı (≤ 2 dar, ≥ 3 geniş).
 
-**Yerel durum:**
-- Dal dışı 8 743 vakada skor 0. h' = 25'e zorlanmış 7 729 başarılıda sızıntı 0.
-- Sınıf her zaman doğru. Kod H1 904/904 ve H2 25/26 vakada doğru çözülüyor.
-- **Açık sorun:** H3 vakalarının 32/136'sında gerçek skor gömülen F'ye eşit çıkmıyor; nedeni incelenirken iş durduruldu. Kod 104/136 vakada doğru çözülüyor.
-- **Bu sorun çözülmeden gönderilmemeli.** Yeniden üretmek için: `python3 kod/sifir/tip/tani2_uret.py -o cozumler/solution_tipTani2_h25_SONDA.py`.
+**Okuma:** `python3 kod/sifir/tip/tani2_uret.py coz 82 SKOR` → kod ve anlamı. Beklenen skor ≈ 19–28. **0.0** = hiçbir sınıf ateşlemedi (tahmin yanlış; sıfır bu üç tipin dışında).
+
+**Yerel doğrulama** (`kod/sifir/tip/tani2_dogrula.py`):
+- Dal dışı 8 743 vakada skor 0. h' = 25'e zorlanmış 7 729 başarılıda sızıntı 0 (kardeşlere benzeyenler dahil).
+- Sınıf ve kod H3 136/136, H2 26/26, H1 904/904 vakada doğru çözülüyor. 3 H2 vakası, hedefe çok yakın durduğu için H1 olarak kodlanıyor.
+- 4 000 düşmanca dizide hata 0, en çok Q 193, en yavaş 0.26 s. Protokol testi temiz.
+
+**Düzeltilen hata:** İlk sürümde kod alanı 100'dü. Gereken ek maliyet (≈ 1 500 puan) okuma ve dönüş bütçesine sığmadığında sonda ham puanı sızdırıyordu (H3'te 30/136). Kod alanı 36'ya indirildi ("en iyi okumanın yeri" özelliği çıkarıldı), böylece ek maliyet < 640. Kod yine sığmazsa vaka sıfırlanıyor.
 
 ---
 
@@ -235,5 +237,6 @@ v82'de aşıma karşı üç koruma var. Üçü de **"şimdiye kadar okunan en iy
 | `kod/sifir/tip/tip_uret.py`, `tip_coz.py`, `tip_dogrula.py` | Dilim / ceza / konum sondaları, çözücüler (faz1–faz4k), doğrulayıcı |
 | `kod/sifir/tip/kor_profil.py`, `kor_analiz.py` | Yerel kör küme profili (bölüm 5) |
 | `kod/sifir/tip/ur_uret.py`, `ur_dogrula.py` | v84 üretici ve doğrulayıcı (bölüm 8.1) |
-| `kod/sifir/tip/tani2_uret.py`, `tani2_dogrula.py` | Tanı 2 (yarım, bölüm 8.2) |
+| `kod/sifir/tip/tani2_uret.py`, `tani2_dogrula.py` | Tanı 2 üretici, çözücü (`coz`) ve doğrulayıcı (bölüm 8.2) |
+| `cozumler/solution_tipTani2_h25_SONDA.py` | Tanı 2 sondası (sha256 `1423de2b08f0`), **ölçüm, final değil** |
 | `cozumler/solution_v84_h25pencere.py` | v84 (sha256 `fb7a67b9f007`) |
