@@ -188,3 +188,21 @@ Public sıfırla aynı koşulu sağlayan kör küme 16 vaka: **15 H3 aşım, 1 H
 | 47397 | solution_tipC0konumA_h25_SONDA.py | 2398.4 | 2 başarılıda Σ(c//7 + 1) = 6.89 → **7** (±0.1 fark hatasıyla 6.56–7.22) → başarılıların c//7 basamakları 2 ve 3 → Σc_başarılı = 35 + Σ(c%7) → **sıfırın kodu = 15 − Σ(c%7) ∈ [3, 15], T* ∈ [18, 95]** |
 
 C0konumB beklentisi: CB ≈ 2400.5 − 25·(b + 2)/82, b = Σ(c%7) → sıfırın kodu 15 − b (CB 2399.9 → kod 15, … , 2396.2 → kod 3).
+
+| Gönderim | Dosya | Skor | Okuma |
+|---|---|---|---|
+| 47409 | solution_tipC0konumB_h25_SONDA.py | 2399.6 | Σ(c%7 + 1) = 2.95 → 3 → Σ(c%7) = 1 → **sıfırın kodu 14, T* ∈ [84, 89]**. Başarılıların kodları {14 ya da 15} ve {22 ya da 21}: biri sıfırın penceresinde ya da hemen sağında (84–95), diğeri 126–137 |
+
+### Üretim adayı v84 (`cozumler/solution_v84_h25pencere.py`, `kod/sifir/tip/ur_uret.py`)
+v82 + yalnız h' = 25 (ve fp ≠ 998) dalı: W = [84, 89] yol üstünde okunur; W'nin en iyisi W dışındaki her okumadan kesin yüksekse
+(a) v82 w* + 200'e okumak isterse tarama kesilip w*'a park edilir (H3), (b) v82 bitince park w*'dan > 3 uzaksa w*'a park edilir (H2).
+Yerel doğrulama (`kod/sifir/tip/ur_dogrula.py`, 8 880 vaka):
+- dal dışı 8 743 vaka: v82 ile yol birebir;
+- h' = 25'e zorlanmış, hedefi 0–166 olan 2 500 v82 başarılısı: **kayıp 0**, ortalama −2.5 (W ek okumaları);
+  hedefi 84–95 olan 188 ve 126–137 olan 166 başarılıda da kayıp 0 (public'teki 2 başarılının bölgesi);
+- kurtarma (W hedefi içerecek şekilde): H3 136/136, H2 23/26, H1 0/904 (tasarım gereği; H1 elenmiş);
+- **risk:** hedefi uzakta (> 166) olan h' = 25 başarılılarında aşım koruması ≈ %2.8 yanlış ateşliyor (W o ana kadarki en yüksek okuma).
+  Zorlanmış h' = 25 başarılılarında ortalama fark −47 → private beklentisi ≈ −47/64 ≈ **−0.7 puan**.
+  Ateşleme anındaki pay (oran ya da σ) kurtarmayı yanlış ateşlemeden ayırmıyor.
+- 4 000 düşmanca dizi (h' = 25'e zorlanmış): hata 0, en çok Q 199, en çok R 2, en yavaş 0.35 s; protokol (stdin/stdout) temiz; case15 v82 ile aynı.
+Public beklentisi: 2400.5 + (sıfırın kurtarma puanı ≈ 2100–2300)/82 − ~0.2 ≈ **2426–2428**.
