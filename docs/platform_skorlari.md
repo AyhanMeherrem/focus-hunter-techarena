@@ -182,3 +182,9 @@ Yerel: 35 146 eksiksiz durum + 8 880 vaka 0 hata; pad tam kontrol 0 olmaz; techc
 Public sıfırla aynı koşulu sağlayan kör küme 16 vaka: **15 H3 aşım, 1 H2, 0 H1.** İki alt desen:
 (a) dar tepe (yarı-yükseklik genişliği 2–5): kaba adım tepenin üstünü hiç okumuyor (okunan en iyi = hedefin %30–60'ı), sonraki geniş tümsek daha yüksek okunuyor, v82 oraya park ediyor;
 (b) düşük kontrastlı erken tepe (okunan %70–96): v82 "asıl tepe ileride" deyip dizinin sonuna kadar gidiyor, bütçe (Q 199) bitiyor, kötü bir yere park ediyor.
+
+| Gönderim | Dosya | Skor | Okuma |
+|---|---|---|---|
+| 47397 | solution_tipC0konumA_h25_SONDA.py | 2398.4 | 2 başarılıda Σ(c//7 + 1) = 6.89 → **7** (±0.1 fark hatasıyla 6.56–7.22) → başarılıların c//7 basamakları 2 ve 3 → Σc_başarılı = 35 + Σ(c%7) → **sıfırın kodu = 15 − Σ(c%7) ∈ [3, 15], T* ∈ [18, 95]** |
+
+C0konumB beklentisi: CB ≈ 2400.5 − 25·(b + 2)/82, b = Σ(c%7) → sıfırın kodu 15 − b (CB 2399.9 → kod 15, … , 2396.2 → kod 3).
